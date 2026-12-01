@@ -3,7 +3,61 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alara Bağcı — AI & ML Engineer</title>
+<title>Alara Bağcı | AI Engineer &amp; Applied AI Researcher, London</title>
+<meta name="description" content="AI Engineer in London with 3+ years building production LLM, RAG and ML systems. Warwick MSc Applied AI (Distinction) and winner of the Prize for Best Performance. Open to AI Engineer, ML Engineer and Applied Scientist roles.">
+<meta name="author" content="Alara Bağcı">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alara Bağcı | AI Engineer &amp; Applied AI Researcher, London">
+<meta property="og:description" content="AI Engineer in London with 3+ years building production LLM, RAG and ML systems. Warwick MSc Applied AI (Distinction) and winner of the Prize for Best Performance. Open to AI Engineer, ML Engineer and Applied Scientist roles.">
+<meta property="og:url" content="https://alarabagci.github.io/">
+<meta property="og:image" content="https://alarabagci.github.io/profile.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1D33'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23D4A017'%3EA%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Alara Bağcı",
+  "jobTitle": "AI Engineer",
+  "url": "https://alarabagci.github.io/",
+  "image": "https://alarabagci.github.io/profile.png",
+  "description": "AI Engineer in London with 3+ years building production LLM, RAG and ML systems. Warwick MSc Applied AI (Distinction) and winner of the Prize for Best Performance. Open to AI Engineer, ML Engineer and Applied Scientist roles.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "London",
+    "addressCountry": "GB"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Warwick"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Yıldız Technical University"
+    }
+  ],
+  "award": [
+    "Prize for Best Performance in MSc Applied AI, University of Warwick (2026)",
+    "WMG Excellence Scholarship, University of Warwick (2025)",
+    "Runner-Up, Technology Captain of the Year, BT Haber Technology Captains Awards (2024)"
+  ],
+  "knowsAbout": [
+    "Large language models",
+    "Retrieval-augmented generation",
+    "LLM evaluation",
+    "Machine learning",
+    "MLOps",
+    "Python",
+    "Azure"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/alarabagci",
+    "https://github.com/AlaraBagci"
+  ]
+}
+</script>
+
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -34,16 +88,6 @@ body { font-family: var(--font-body); color: var(--navy); background: var(--whit
 .hamburger span { display: block; width: 100%; height: 2px; background: var(--navy); position: absolute; left: 0; transition: var(--transition); }
 .hamburger span:nth-child(1) { top: 0; } .hamburger span:nth-child(2) { top: 9px; } .hamburger span:nth-child(3) { top: 18px; }
 
-/* Language Switcher */
-.lang-switcher { position: relative; }
-.lang-btn { display: flex; align-items: center; gap: 0.35rem; background: var(--beige); border: 1px solid var(--beige-mid); border-radius: 8px; padding: 0.35rem 0.7rem; font-size: 0.8rem; font-weight: 600; color: var(--slate); cursor: pointer; transition: all var(--transition); font-family: var(--font-body); }
-.lang-btn:hover { border-color: var(--accent); color: var(--accent); }
-.lang-btn::after { content: ''; display: none; } /* override nav link underline */
-.lang-dropdown { position: absolute; top: calc(100% + 8px); right: 0; background: var(--white); border: 1px solid var(--beige-mid); border-radius: 10px; box-shadow: 0 8px 24px rgba(11,29,51,0.1); overflow: hidden; opacity: 0; visibility: hidden; transform: translateY(-4px); transition: all 0.2s ease; min-width: 150px; z-index: 200; }
-.lang-dropdown.open { opacity: 1; visibility: visible; transform: translateY(0); }
-.lang-option { display: flex; align-items: center; gap: 0.6rem; padding: 0.65rem 1rem; font-size: 0.85rem; color: var(--slate); cursor: pointer; transition: background 0.15s; text-decoration: none; font-weight: 500; }
-.lang-option:hover { background: var(--beige); }
-.lang-option.active { color: var(--accent); font-weight: 700; background: var(--accent-glow); }
 
 .hero { min-height: 100vh; display: flex; align-items: center; background: var(--navy); position: relative; overflow: hidden; }
 .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse at 70% 20%, rgba(42,85,128,0.35) 0%, transparent 60%), radial-gradient(ellipse at 20% 80%, rgba(184,134,11,0.12) 0%, transparent 50%); pointer-events: none; }
@@ -184,8 +228,18 @@ section { padding: 5rem 2rem; }
   .nav-links { display: none; } .hamburger { display: block; }
   .nav-links.open { display: flex; flex-direction: column; position: fixed; top: 64px; left: 0; right: 0; background: var(--beige); padding: 2rem; gap: 1.5rem; border-bottom: 1px solid var(--beige-mid); box-shadow: 0 8px 24px rgba(11,29,51,0.08); }
   .hero h1 { font-size: 2rem; } .hero-stats { gap: 1.5rem; } section { padding: 3rem 1.25rem; }
-  .lang-switcher { position: static; } .lang-dropdown { left: 0; right: auto; }
 }
+
+.hero-stats { flex-wrap: wrap; row-gap: 1.25rem; column-gap: 1.5rem; }
+.btn-outline .btn-icon { font-size: 1rem; }
+.msc-card.wide { grid-column: 1 / -1; }
+.diss-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 2rem; align-items: start; }
+.findings-title { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin: 1rem 0 0.25rem; }
+.chart-fig { margin: 0; background: var(--beige); border: 1px solid var(--beige-mid); border-radius: 12px; padding: 1rem 1rem 0.75rem; }
+.chart-fig svg { width: 100%; height: auto; display: block; }
+.chart-fig figcaption { font-size: 0.78rem; color: var(--steel); line-height: 1.55; margin-top: 0.5rem; }
+.chart-title { font-size: 0.85rem; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
+@media (max-width: 900px) { .diss-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -194,21 +248,12 @@ section { padding: 5rem 2rem; }
   <div class="nav-inner">
     <a href="#" class="nav-logo">A<span>.</span>Bağcı</a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#about" data-i18n="nav_about">About</a></li>
-      <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
-      <li><a href="#msc-projects" data-i18n="nav_academic">Academic Work</a></li>
-      <li><a href="#awards" data-i18n="nav_awards">Awards</a></li>
-      <li><a href="#education" data-i18n="nav_education">Education</a></li>
-      <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
-      <li class="lang-switcher">
-        <button class="lang-btn" id="langBtn">🇬🇧 EN ▾</button>
-        <div class="lang-dropdown" id="langDropdown">
-          <div class="lang-option active" data-lang="en">🇬🇧 English</div>
-          <div class="lang-option" data-lang="tr">🇹🇷 Türkçe</div>
-          <div class="lang-option" data-lang="de">🇩🇪 Deutsch</div>
-          <div class="lang-option" data-lang="es">🇪🇸 Español</div>
-        </div>
-      </li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#msc-projects">Academic Work</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
     <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
@@ -217,18 +262,19 @@ section { padding: 5rem 2rem; }
 <section class="hero">
   <div class="hero-inner">
     <div>
-      <h1>AI &amp; Machine Learning <span class="accent" data-i18n="hero_title_accent">Engineer</span></h1>
-      <p class="hero-sub" data-i18n="hero_sub">AI and ML engineer with 3+ years building production ML systems, RAG and LLM applications. Currently leading the AI work at Monq, a London fintech startup. Warwick MSc Applied AI graduate (Distinction) and WMG Excellence Scholar.</p>
+      <div class="hero-tag">Open to AI/ML Engineer &amp; Applied Scientist roles · London</div>
+      <h1>AI Engineer &amp; <span class="accent">Applied AI Researcher</span></h1>
+      <p class="hero-sub">AI Engineer with 3+ years building production LLM, RAG and ML systems. Warwick MSc Applied AI graduate (Distinction) and winner of the Prize for Best Performance. Built the AI foundations at a London fintech, and led K-Bot, a GPT-4 chatbot used by 1,200+ employees.</p>
       <div class="hero-stats">
-        <div><div class="hero-stat-num">5+</div><div class="hero-stat-label" data-i18n="stat_systems">Production Systems</div></div>
-        <div><div class="hero-stat-num">1</div><div class="hero-stat-label" data-i18n="stat_global">Global Award</div></div>
-        <div><div class="hero-stat-num">1</div><div class="hero-stat-label" data-i18n="stat_uk">UK National Award</div></div>
-        <div><div class="hero-stat-num">4</div><div class="hero-stat-label" data-i18n="stat_turkey">Turkey National Awards</div></div>
-        <div><div class="hero-stat-num">1</div><div class="hero-stat-label" data-i18n="stat_enterprise">Enterprise Level Award</div></div>
+        <div><div class="hero-stat-num">3+</div><div class="hero-stat-label">Years in production AI</div></div>
+        <div><div class="hero-stat-num">1,200+</div><div class="hero-stat-label">K-Bot users</div></div>
+        <div><div class="hero-stat-num">11</div><div class="hero-stat-label">RAG set-ups tested</div></div>
+        <div><div class="hero-stat-num">#1</div><div class="hero-stat-label">Top of MSc cohort</div></div>
       </div>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-primary" data-i18n="btn_contact">Get in Touch</a>
-        <a href="#experience" class="btn btn-outline" data-i18n="btn_portfolio">View Portfolio</a>
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        <a href="Alara_Bagci_CV.pdf" class="btn btn-outline" download><span class="btn-icon">📄</span> Download CV</a>
+        <a href="#experience" class="btn btn-outline">View Portfolio</a>
       </div>
     </div>
     <div class="hero-card">
@@ -236,15 +282,16 @@ section { padding: 5rem 2rem; }
         <div class="hero-avatar"><img src="profile.png" alt="Alara Bağcı"></div>
         <div>
           <div class="hero-card-name">Alara Bağcı</div>
-          <div class="hero-card-role" data-i18n="card_role">AI/ML Engineer</div>
+          <div class="hero-card-role">AI Engineer</div>
         </div>
       </div>
       <div class="hero-card-items">
-        <div class="hero-card-item"><div class="hero-card-icon">💼</div><span data-i18n="card_current">AI Engineer, Monq</span></div>
-        <div class="hero-card-item"><div class="hero-card-icon">🎓</div><span data-i18n="card_msc">MSc Applied AI (Distinction), University of Warwick</span></div>
-        <div class="hero-card-item"><div class="hero-card-icon">📍</div><span data-i18n="card_location">London, United Kingdom</span></div>
-        <div class="hero-card-item"><div class="hero-card-icon">🏆</div><span data-i18n="card_scholarship">WMG Excellence Scholarship (Top 5%)</span></div>
-        <div class="hero-card-item"><div class="hero-card-icon">🏅</div><span data-i18n="card_captain">Technology Captain Runner-Up 2024</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">💼</div><span>Software Engineer (AI), Monq · 2026</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">🎓</div><span>MSc Applied AI (Distinction), University of Warwick</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">⭐</div><span>Prize for Best Performance, MSc Applied AI</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">📍</div><span>London, United Kingdom</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">🏆</div><span>WMG Excellence Scholarship (Top 5%)</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">🏅</div><span>Technology Captain Runner-Up 2024</span></div>
       </div>
     </div>
   </div>
@@ -252,18 +299,18 @@ section { padding: 5rem 2rem; }
 
 <section id="about">
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="nav_about">About Me</div>
+    <div class="section-label">About Me</div>
     <div class="about-grid">
       <div class="about-text">
-        <p data-i18n="about_p1">AI and Machine Learning Engineer based in London with a strong mathematical foundation and hands-on production experience. The MSc in Applied Artificial Intelligence at the University of Warwick was completed with Distinction grades in all modules, and the competitive WMG Excellence Scholarship was awarded. At Monq, a London fintech startup, the AI work is currently led, and LLM agents using Graph-RAG, evaluation harnesses, guardrails and audit logging for every model call are being built.</p>
-        <p data-i18n="about_p2">Over 3 years at Assan Bilişim (Kibar Holding, Turkey), production-grade ML systems were designed and deployed, spanning energy forecasting, computer vision quality inspection, enterprise RAG chatbots, predictive quality models, and logistics optimisation. Each project delivered measurable business impact, and the work has been recognised with 5 national technology awards, including Technology Captain Runner-Up of the Year 2024.</p>
-        <p data-i18n="about_p3">The dissertation, in collaboration with industry partner Raiven, evaluated retrieval strategies for RAG systems on UK planning policy documents. A benchmark comparing 11 RAG set-ups, including hybrid search with reranking, hierarchical chunking and Graph-RAG, was built, and general, legal and fine-tuned embedding models were compared using RAGAS. A guest lecture on Introduction to RAG and Emerging RAG Technologies was also co-delivered to MSc students at Warwick.</p>
-        </div>
+        <p>I am an AI Engineer in London with a strong mathematical foundation and 3+ years of hands-on production experience. I finished my MSc in Applied Artificial Intelligence at the University of Warwick with a Distinction, and I won the Prize for Best Performance, awarded for the highest overall mark in the cohort. I also received the WMG Excellence Scholarship (top 5% of applicants).</p>
+        <p>At Monq, a London fintech startup, I built the company's first AI foundations: a central Python AI service, evaluation checks with promptfoo and RAGAS in CI/CD, and metrics for prompts and model outputs. Before that, I spent three years at Assan Bilişim (Kibar Holding), where I designed and deployed production systems: an enterprise RAG chatbot, energy forecasting, computer vision quality inspection, predictive quality models and logistics optimisation. That work won national technology awards, including Technology Captain Runner-Up of the Year 2024.</p>
+        <p>My dissertation, with industry partner Raiven, benchmarked 11 RAG set-ups on UK planning policy documents, from hybrid search and reranking to hierarchical chunking and Graph-RAG, and traced where evidence gets lost in the pipeline. I also co-delivered a guest lecture on RAG and Graph-RAG to MSc students at Warwick.</p>
+      </div>
       <div class="about-highlights">
-        <div class="about-highlight"><div class="about-highlight-icon"></div><h4 data-i18n="hl_ml">Production ML</h4><p data-i18n="hl_ml_desc">End-to-end ML systems from data engineering to deployment and monitoring</p></div>
-        <div class="about-highlight"><div class="about-highlight-icon"></div><h4 data-i18n="hl_rag">GenAI &amp; Agents</h4><p data-i18n="hl_rag_desc">LLM agents, Graph-RAG and RAG systems with evaluation, guardrails and audit logging</p></div>
-        <div class="about-highlight"><div class="about-highlight-icon"></div><h4 data-i18n="hl_cv">Computer Vision</h4><p data-i18n="hl_cv_desc">Real-time defect detection with &lt;100ms latency in manufacturing</p></div>
-        <div class="about-highlight"><div class="about-highlight-icon"></div><h4 data-i18n="hl_ds">Data Science</h4><p data-i18n="hl_ds_desc">Statistical modelling, forecasting, and actionable business insights</p></div>
+        <div class="about-highlight"><div class="about-highlight-icon"></div><h4>Production ML</h4><p>End-to-end ML systems from data engineering to deployment and monitoring</p></div>
+        <div class="about-highlight"><div class="about-highlight-icon"></div><h4>GenAI &amp; RAG</h4><p>RAG systems and LLM evaluation, from enterprise chatbots to research benchmarks</p></div>
+        <div class="about-highlight"><div class="about-highlight-icon"></div><h4>Computer Vision</h4><p>Real-time defect detection with &lt;100ms latency in manufacturing</p></div>
+        <div class="about-highlight"><div class="about-highlight-icon"></div><h4>Data Science</h4><p>Statistical modelling, forecasting, and actionable business insights</p></div>
       </div>
     </div>
   </div>
@@ -271,87 +318,74 @@ section { padding: 5rem 2rem; }
 
 <section id="experience" class="bg-alt">
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="nav_experience">Professional Experience</div>
-    <h2 class="section-title" data-i18n="exp_title">Enterprise AI Solutions</h2>
+    <div class="section-label">Professional Experience</div>
+    <h2 class="section-title">Enterprise AI Solutions</h2>
     <div class="timeline">
 
 <div class="timeline-item">
-
-<div class="timeline-header">
-
-<span class="timeline-role" data-i18n="role0">AI Engineer</span>
-
-<span class="timeline-date">September 2026 · Present</span>
-
-</div>
-
-<div class="timeline-company" data-i18n="fin_company">Monq (Fintech Startup), London, UK</div>
-
-<div class="project-cards">
-
-<div class="project-card">
-
-<h4 data-i18n="fin_title">💼 Building the AI Layer for a Fintech Startup</h4>
-
-<p data-i18n="fin_desc">AI at Monq, an early-stage startup, is owned end to end: options are researched, the approach is chosen and it is built alongside the software engineers. A separate AI service layer is being built so that LLM features can change without touching the main product, together with multi-agent workflows in LangGraph that use Graph-RAG over a knowledge graph. An evaluation harness with promptfoo and RAGAS is being set up in the GitHub CI/CD pipeline, so that prompts, retrieval and agents are tested before release. Every LLM call goes through prompt injection and PII checks, and every prompt, model version, output and metric is logged. This audit trail supports the work towards EU AI Act, ISO/IEC 42001 and FCA requirements. VS Code, Cursor and Claude Code are used day to day to build faster.</p>
-
-<div class="project-tags"><span class="tag">LangGraph</span><span class="tag">AI Agents</span><span class="tag">Graph-RAG</span><span class="tag">Knowledge Graphs</span><span class="tag">promptfoo</span><span class="tag">RAGAS</span><span class="tag">LLM Evaluation</span><span class="tag">Guardrails</span><span class="tag">PII Detection</span><span class="tag">AI Governance</span><span class="tag">Audit Trails</span><span class="tag">CI/CD</span><span class="tag">GitHub</span><span class="tag">Cursor</span><span class="tag">Claude Code</span></div>
-
-</div>
-
-</div>
-
-</div>
+        <div class="timeline-header">
+          <span class="timeline-role">Software Engineer (AI) · Contract</span>
+          <span class="timeline-date">September 2026 · December 2026</span>
+        </div>
+        <div class="timeline-company">Monq (Fintech Startup), London, UK</div>
+        <div class="project-cards">
+          <div class="project-card">
+            <h4>💼 Building the AI Foundations for a Fintech Startup</h4>
+            <p>Monq was an early-stage startup with no AI service, no AI checks in CI and no evaluation metrics. LLM calls, prompts and model settings sat in scattered TypeScript backend files with no single gate. I migrated them into a separate Python AI service, which gave the team one place to control and evaluate models. I then built the company's first evaluation checks with promptfoo and RAGAS and ran them in the GitHub CI/CD pipeline, so prompt and model changes were tested before release, and I designed metrics and a harness for the quality of prompts and outputs. I also wrote a proposal for the product team on audit logging of prompts, model versions and outputs, to support EU AI Act, ISO/IEC 42001 and FCA traceability needs. I reviewed pull requests daily and used Claude Code and Cursor to ship faster.</p>
+            <div class="project-tags"><span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">AI Service Design</span><span class="tag">promptfoo</span><span class="tag">RAGAS</span><span class="tag">LLM Evaluation</span><span class="tag">CI/CD</span><span class="tag">GitHub</span><span class="tag">Code Review</span><span class="tag">Claude Code</span><span class="tag">Cursor</span></div>
+          </div>
+        </div>
+      </div>
 
       <div class="timeline-item">
         <div class="timeline-header">
-          <span class="timeline-role" data-i18n="role1">AI/ML Engineer </span>
+          <span class="timeline-role">AI/ML Engineer </span>
           <span class="timeline-date">June 2022 · September 2025</span>
         </div>
         <div class="timeline-company">Assan Bilişim (Kibar Holding), Turkey</div>
         <div class="project-cards">
           <div class="project-card">
             <h4>🤖 K-Bot: Enterprise RAG Chatbot <span style="color:var(--gold);font-size:0.75rem;font-weight:600;">Award-Winning</span></h4>
-            <p data-i18n="kbot_desc">Led the full lifecycle of K-Bot, a GPT-4 powered Retrieval-Augmented Generation chatbot serving 1,200+ employees across HR and IT departments. Led cross-functional scoping and discovery sessions with HR, Data Warehouse and ERP teams to align technical specifications with business workflows and define end-to-end test scenarios. Built the retrieval on Azure OpenAI (now part of Microsoft Foundry) with vector and semantic search over internal policies, procedures and IT documentation. Built the chat flow in Microsoft Copilot Studio, user interfaces in Power Apps, Power Automate workflows for the integrations and data flows, and used Azure AI services for document processing. Deployed via Microsoft Teams and SAP, with an external Streamlit portal connected through a secure Flask API. Ran non-technical presentations and AI literacy workshops to drive adoption, and co-produced an English video demo of the system.</p>
-            <p class="project-impact" data-i18n="kbot_impact">Impact: 50% reduction in operational workload · 3x faster information access · 85%+ user satisfaction · Won 3 national technology awards</p>
+            <p>Led the full lifecycle of K-Bot, a GPT-4 powered Retrieval-Augmented Generation chatbot serving 1,200+ employees across HR and IT departments. Led cross-functional scoping and discovery sessions with HR, Data Warehouse and ERP teams to align technical specifications with business workflows and define end-to-end test scenarios. Built the retrieval on Azure OpenAI (now part of Microsoft Foundry) with vector and semantic search over internal policies, procedures and IT documentation. Built the chat flow in Microsoft Copilot Studio, user interfaces in Power Apps, Power Automate workflows for the integrations and data flows, and used Azure AI services for document processing. Deployed via Microsoft Teams and SAP, with an external Streamlit portal connected through a secure Flask API. Ran non-technical presentations and AI literacy workshops to drive adoption, and co-produced an English video demo of the system.</p>
+            <p class="project-impact">Impact: 50% reduction in operational workload · 3x faster information access · 85%+ user satisfaction · Won 3 national technology awards</p>
             <div class="project-tags"><span class="tag">GPT-4</span><span class="tag">Azure OpenAI</span><span class="tag">RAG</span><span class="tag">Copilot Studio</span><span class="tag">Microsoft Foundry</span><span class="tag">Power Automate</span><span class="tag">Power Apps</span><span class="tag">Azure AI Services</span><span class="tag">Flask</span><span class="tag">Streamlit</span><span class="tag">MS SQL Server</span><span class="tag">SAP</span><span class="tag">Microsoft Teams</span></div>
           </div>
           <div class="project-card">
             <h4>⚡ Energy Forecasting &amp; Profit Optimisation System <span style="color:var(--gold);font-size:0.75rem;font-weight:600;">Award-Winning</span></h4>
-            <p data-i18n="energy_desc">Developed production XGBoost regression models to forecast Turkey's national electricity consumption and market clearing prices (PTF), enabling data-driven hydroelectric production planning. Implemented cvxpy-based mathematical optimisation for profit maximisation against the national electricity grid. Built an end-to-end automated MLOps pipeline on Azure integrating Synapse Analytics for data warehousing, Azure ML for model training and experiment tracking, and MLflow for model versioning and lifecycle management. Automated retraining and CI/CD deployment through Azure DevOps. Engineered a REST API data ingestion pipeline with automated error handling, data validation, and daily SQL database writes. Implemented statistical time series analysis and feature engineering incorporating weather data, historical consumption patterns, and economic indicators. Generated automated QlikSense dashboards for real-time business reporting and KPI tracking.</p>
-            <p class="project-impact" data-i18n="energy_impact">Impact: 2% profit margin increase · £250K+ annual revenue uplift · 92% forecast accuracy · 18% reduction in forecasting error · Project of the Year 2023</p>
+            <p>Developed production XGBoost regression models to forecast Turkey's national electricity consumption and market clearing prices (PTF), enabling data-driven hydroelectric production planning. Implemented cvxpy-based mathematical optimisation for profit maximisation against the national electricity grid. Built an end-to-end automated MLOps pipeline on Azure integrating Synapse Analytics for data warehousing, Azure ML for model training and experiment tracking, and MLflow for model versioning and lifecycle management. Automated retraining and CI/CD deployment through Azure DevOps. Engineered a REST API data ingestion pipeline with automated error handling, data validation, and daily SQL database writes. Implemented statistical time series analysis and feature engineering incorporating weather data, historical consumption patterns, and economic indicators. Generated automated QlikSense dashboards for real-time business reporting and KPI tracking.</p>
+            <p class="project-impact">Impact: 2% profit margin increase · £250K+ annual revenue uplift · 92% forecast accuracy · 18% reduction in forecasting error · Project of the Year 2023</p>
             <div class="project-tags"><span class="tag">XGBoost</span><span class="tag">Azure ML</span><span class="tag">MLflow</span><span class="tag">Azure Synapse</span><span class="tag">Azure DevOps</span><span class="tag">cvxpy</span><span class="tag">CI/CD</span><span class="tag">QlikSense</span><span class="tag">REST APIs</span><span class="tag">SQL</span><span class="tag">Time Series</span></div>
           </div>
           <div class="project-card">
-            <h4 data-i18n="cv_title">👁️ Computer Vision Defect Detection</h4>
-            <p data-i18n="cv_desc">Engineered a real-time YOLOv8 defect detection system for automated visual inspection of surface and structural defects on manufacturing production lines. Trained on 15,000+ annotated images achieving 94% precision, exported to ONNX format for edge deployment with &lt;100ms inference latency. Integrated with PLC sensors for continuous 24/7 operation. Designed a model evaluation framework with precision-recall analysis and production monitoring.</p>
-            <p class="project-impact" data-i18n="cv_impact">Impact: 30% improvement in defect detection · Eliminated manual quality checks · Prevented faulty shipments</p>
+            <h4>👁️ Computer Vision Defect Detection</h4>
+            <p>Engineered a real-time YOLOv8 defect detection system for automated visual inspection of surface and structural defects on manufacturing production lines. Trained on 15,000+ annotated images achieving 94% precision, exported to ONNX format for edge deployment with &lt;100ms inference latency. Integrated with PLC sensors for continuous 24/7 operation. Designed a model evaluation framework with precision-recall analysis and production monitoring.</p>
+            <p class="project-impact">Impact: 30% improvement in defect detection · Eliminated manual quality checks · Prevented faulty shipments</p>
             <div class="project-tags"><span class="tag">YOLOv8</span><span class="tag">PyTorch</span><span class="tag">ONNX</span><span class="tag">OpenCV</span><span class="tag">Azure ML</span><span class="tag">Edge Computing</span><span class="tag">PLC Integration</span></div>
           </div>
           <div class="project-card">
-            <h4 data-i18n="quality_title">🏭 Product Quality Prediction</h4>
-            <p data-i18n="quality_desc">Developed multi-class XGBoost classification models achieving 89% F1-score to predict product serviceability and quality outcomes pre-shipment based on 47 production parameters. Performed extensive feature engineering, statistical analysis, and model validation using cross-validation. Integrated with SAP and Microsoft Fabric via bi-directional Flask API.</p>
-            <p class="project-impact" data-i18n="quality_impact">Impact: 23% reduction in rework · Minimised production delays · Prevented faulty shipments</p>
+            <h4>🏭 Product Quality Prediction</h4>
+            <p>Developed multi-class XGBoost classification models achieving 89% F1-score to predict product serviceability and quality outcomes pre-shipment based on 47 production parameters. Performed extensive feature engineering, statistical analysis, and model validation using cross-validation. Integrated with SAP and Microsoft Fabric via bi-directional Flask API.</p>
+            <p class="project-impact">Impact: 23% reduction in rework · Minimised production delays · Prevented faulty shipments</p>
             <div class="project-tags"><span class="tag">XGBoost</span><span class="tag">Scikit-learn</span><span class="tag">SMOTE</span><span class="tag">SAP</span><span class="tag">Flask</span><span class="tag">Microsoft Fabric</span></div>
           </div>
           <div class="project-card">
-            <h4 data-i18n="logistics_title">📦 3D Logistics Optimisation</h4>
-            <p data-i18n="logistics_desc">Spearheaded the entire project lifecycle as autonomous project manager, from initial data collection and constraint elicitation to MVP definition, utilizing Azure DevOps and Smartsheet for agile project management and milestone tracking. Created a bin-packing optimisation algorithm balancing multi-dimensional constraints including sequence, weight distribution, volume utilisation, and load stability (200+ constraints). Deployed via Flask API integrated with SAP for automated order processing, with an interactive 3D visualisation interface built using FastAPI.</p>
-            <p class="project-impact" data-i18n="logistics_impact">Impact: 15% improvement in truck utilisation · 60% reduction in manual planning · Standardised all domestic shipments</p>
+            <h4>📦 3D Logistics Optimisation</h4>
+            <p>Spearheaded the entire project lifecycle as autonomous project manager, from initial data collection and constraint elicitation to MVP definition, utilizing Azure DevOps and Smartsheet for agile project management and milestone tracking. Created a bin-packing optimisation algorithm balancing multi-dimensional constraints including sequence, weight distribution, volume utilisation, and load stability (200+ constraints). Deployed via Flask API integrated with SAP for automated order processing, with an interactive 3D visualisation interface built using FastAPI.</p>
+            <p class="project-impact">Impact: 15% improvement in truck utilisation · 60% reduction in manual planning · Standardised all domestic shipments</p>
             <div class="project-tags"><span class="tag">Python</span><span class="tag">Optimisation</span><span class="tag">Flask</span><span class="tag">FastAPI</span><span class="tag">SAP</span><span class="tag">Three.js</span></div>
           </div>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-header">
-          <span class="timeline-role" data-i18n="role2">Back-End Developer (Internship)</span>
+          <span class="timeline-role">Back-End Developer (Internship)</span>
           <span class="timeline-date">July 2021 · March 2022</span>
         </div>
         <div class="timeline-company">FRANK. Digital, Turkey (Remote)</div>
         <div class="project-cards">
           <div class="project-card">
-            <h4 data-i18n="frank_title">💻 Scalable Web Application Development</h4>
-            <p data-i18n="frank_desc">Developed and maintained scalable web applications using .NET Core, building efficient APIs and server-side logic alongside senior developers. Implemented database structures and wrote optimised SQL queries for data retrieval and performance improvement. Collaborated with UX designers to translate design requirements into efficient system logic. Worked remotely in an agile environment, managing tasks independently and delivering on sprint commitments.</p>
+            <h4>💻 Scalable Web Application Development</h4>
+            <p>Developed and maintained scalable web applications using .NET Core, building efficient APIs and server-side logic alongside senior developers. Implemented database structures and wrote optimised SQL queries for data retrieval and performance improvement. Collaborated with UX designers to translate design requirements into efficient system logic. Worked remotely in an agile environment, managing tasks independently and delivering on sprint commitments.</p>
             <div class="project-tags"><span class="tag">C#</span><span class="tag">.NET Core</span><span class="tag">SQL</span><span class="tag">Visual Studio</span><span class="tag">REST APIs</span><span class="tag">Agile</span></div>
           </div>
         </div>
@@ -362,22 +396,96 @@ section { padding: 5rem 2rem; }
 
 <section id="msc-projects">
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="nav_academic">Academic Work</div>
-    <h2 class="section-title" data-i18n="acad_title">Research, Coursework &amp; Teaching</h2>
-    <p class="section-desc" data-i18n="acad_desc">Dissertation research, outstanding coursework, and guest lecturing at the University of Warwick.</p>
+    <div class="section-label">Academic Work</div>
+    <h2 class="section-title">Research, Coursework &amp; Teaching</h2>
+    <p class="section-desc">Dissertation research, outstanding coursework, and guest lecturing at the University of Warwick.</p>
     <div class="msc-grid">
-      <div class="msc-card">
-        <div class="badge badge-research" data-i18n="badge_diss">🔬 Dissertation</div>
-        <h3 data-i18n="diss_title">Evaluation of Retrieval Strategies for RAG-Based Systems in UK Planning Policy Documents</h3>
-        <div class="module" data-i18n="diss_module">Industry Collaboration with Raiven</div>
-        <p data-i18n="diss_desc">Built a benchmark comparing 11 RAG set-ups on 245 UK planning policy documents: dense search, hybrid keyword and dense search with reranking, hierarchical chunking at different sizes, and Graph-RAG with regex-based and LLM-extracted knowledge graphs. Compared general BGE, LEGAL-BERT and a BGE model fine-tuned on planning text, and evaluated every set-up with RAGAS and a custom citation-quality metric on 60 single-hop and 30 multi-hop questions. Held weekly architecture meetings with the team at Raiven.</p>
-        <div class="msc-links"><a href="https://github.com/AlaraBagci/nppf-rag-dissertation" class="msc-link" target="_blank">📂 GitHub Repo</a></div>
+      <div class="msc-card wide">
+        <div class="badge badge-research">🔬 Dissertation · Distinction</div>
+        <h3>Evaluation of Retrieval Strategies for RAG-Based Systems in UK Planning Policy Documents</h3>
+        <div class="module">Industry collaboration with Raiven · Supervisor: Amir Kayhani</div>
+        <div class="diss-grid">
+          <div>
+            <p>Built a benchmark of 11 RAG configurations on a 245-file corpus (89 usable documents, 955 chunks) of the National Planning Policy Framework and the Coventry Local Plan. Compared dense, hybrid (BM25 + dense with reciprocal rank fusion), hierarchical and Graph-RAG retrieval, and three embedding models: general BGE, LEGAL-BERT and a BGE model fine-tuned on planning text. Scored every set-up with RAGAS and a custom citation-quality metric on 60 single-hop and 30 multi-hop questions. Raiven provided mentorship, the use case and hardware, with monthly technical discussions.</p>
+            <div class="findings-title">Key findings</div>
+            <ul class="edu-bullets">
+              <li>Hybrid retrieval gave the largest gain: context precision rose from 0.634 to 0.929.</li>
+              <li>Fine-tuned embeddings helped only slightly (five-metric mean 0.950 against 0.946 for general BGE, inside the noise threshold).</li>
+              <li>Graph retrieval found cross-document evidence, then a pointwise reranker discarded it: 14 of 30 questions held both required chunks before reranking, 1 of 30 after. Widening top-k from 5 to 8 tripled retention from 7% to 23%.</li>
+              <li>Limits: single runs, one corpus, and an LLM-generated benchmark.</li>
+            </ul>
+            <div class="msc-links" style="margin-top:1rem;"><a href="https://github.com/AlaraBagci/nppf-rag-dissertation" class="msc-link" target="_blank" rel="noopener">📂 GitHub Repo</a></div>
+          </div>
+          <figure class="chart-fig">
+            <div class="chart-title">Average score by configuration, single-hop benchmark</div>
+            <svg viewBox="0 0 520 322" role="img" aria-labelledby="chtTitle chtDesc" xmlns="http://www.w3.org/2000/svg" font-family="DM Sans, sans-serif">
+<title id="chtTitle">Average score of 11 RAG configurations</title>
+<desc id="chtDesc">Dot plot of the five-metric average for 11 RAG configurations on the single-hop benchmark, from 0.815 for the raw corpus to 0.951 for the combined system. Hybrid retrieval jumps from 0.823 to 0.946.</desc>
+<line x1="150.0" y1="10" x2="150.0" y2="278" stroke="#E2E8F0" stroke-width="1"/>
+<text x="150.0" y="293" font-size="11" fill="#64748B" text-anchor="middle">0.80</text>
+<line x1="225.5" y1="10" x2="225.5" y2="278" stroke="#E2E8F0" stroke-width="1"/>
+<text x="225.5" y="293" font-size="11" fill="#64748B" text-anchor="middle">0.84</text>
+<line x1="301.0" y1="10" x2="301.0" y2="278" stroke="#E2E8F0" stroke-width="1"/>
+<text x="301.0" y="293" font-size="11" fill="#64748B" text-anchor="middle">0.88</text>
+<line x1="376.5" y1="10" x2="376.5" y2="278" stroke="#E2E8F0" stroke-width="1"/>
+<text x="376.5" y="293" font-size="11" fill="#64748B" text-anchor="middle">0.92</text>
+<line x1="452.0" y1="10" x2="452.0" y2="278" stroke="#E2E8F0" stroke-width="1"/>
+<text x="452.0" y="293" font-size="11" fill="#64748B" text-anchor="middle">0.96</text>
+<text x="301" y="313" font-size="11" fill="#64748B" text-anchor="middle">Five-metric average (4 RAGAS metrics + citation quality)</text>
+<text x="140" y="30.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">0 Raw corpus</text>
+<line x1="150" y1="26.0" x2="178.3" y2="26.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="178.3" cy="26.0" r="5.5" fill="#1B3A5C"/>
+<text x="188.3" y="30.0" font-size="11.5" fill="#0B1D33">0.815</text>
+<text x="140" y="54.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">1 Dense only</text>
+<line x1="150" y1="50.0" x2="193.4" y2="50.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="193.4" cy="50.0" r="5.5" fill="#1B3A5C"/>
+<text x="203.4" y="54.0" font-size="11.5" fill="#0B1D33">0.823</text>
+<text x="140" y="78.0" font-size="11.5" fill="#3A4F6A" text-anchor="end" font-weight="700">2 Hybrid (BM25+dense)</text>
+<line x1="150" y1="74.0" x2="425.6" y2="74.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="425.6" cy="74.0" r="5.5" fill="#B8860B"/>
+<text x="435.6" y="78.0" font-size="11.5" fill="#0B1D33" font-weight="700">0.946</text>
+<text x="140" y="102.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">3 Hierarchical</text>
+<line x1="150" y1="98.0" x2="321.8" y2="98.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="321.8" cy="98.0" r="5.5" fill="#1B3A5C"/>
+<text x="331.8" y="102.0" font-size="11.5" fill="#0B1D33">0.891</text>
+<text x="140" y="126.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">4a LEGAL-BERT</text>
+<line x1="150" y1="122.0" x2="412.4" y2="122.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="412.4" cy="122.0" r="5.5" fill="#1B3A5C"/>
+<text x="422.4" y="126.0" font-size="11.5" fill="#0B1D33">0.939</text>
+<text x="140" y="150.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">4b Fine-tuned BGE</text>
+<line x1="150" y1="146.0" x2="433.1" y2="146.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="433.1" cy="146.0" r="5.5" fill="#1B3A5C"/>
+<text x="443.1" y="150.0" font-size="11.5" fill="#0B1D33">0.950</text>
+<text x="140" y="174.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">5 Regex graph</text>
+<line x1="150" y1="170.0" x2="425.6" y2="170.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="425.6" cy="170.0" r="5.5" fill="#1B3A5C"/>
+<text x="435.6" y="174.0" font-size="11.5" fill="#0B1D33">0.946</text>
+<text x="140" y="198.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">6a Hier. + embeddings</text>
+<line x1="150" y1="194.0" x2="363.3" y2="194.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="363.3" cy="194.0" r="5.5" fill="#1B3A5C"/>
+<text x="373.3" y="198.0" font-size="11.5" fill="#0B1D33">0.913</text>
+<text x="140" y="222.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">6b Hier. 512 leaf</text>
+<line x1="150" y1="218.0" x2="402.9" y2="218.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="402.9" cy="218.0" r="5.5" fill="#1B3A5C"/>
+<text x="412.9" y="222.0" font-size="11.5" fill="#0B1D33">0.934</text>
+<text x="140" y="246.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">7 LLM graph</text>
+<line x1="150" y1="242.0" x2="431.2" y2="242.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="431.2" cy="242.0" r="5.5" fill="#1B3A5C"/>
+<text x="441.2" y="246.0" font-size="11.5" fill="#0B1D33">0.949</text>
+<text x="140" y="270.0" font-size="11.5" fill="#3A4F6A" text-anchor="end">8 Combined</text>
+<line x1="150" y1="266.0" x2="435.0" y2="266.0" stroke="#CBD5E1" stroke-width="2"/>
+<circle cx="435.0" cy="266.0" r="5.5" fill="#1B3A5C"/>
+<text x="445.0" y="270.0" font-size="11.5" fill="#0B1D33">0.951</text>
+</svg>
+            <figcaption>Gold marks hybrid search, the largest single gain. Scores are single runs; differences below about 0.01 to 0.02 are within noise.</figcaption>
+          </figure>
+        </div>
       </div>
       <div class="msc-card">
         <div class="badge badge-outstanding">⭐ Outstanding Grade</div>
-        <h3 data-i18n="wm9qg_title">Fundamentals of AI and Data Mining</h3>
+        <h3>Fundamentals of AI and Data Mining</h3>
         <div class="module">WM9QG · Group Application &amp; Individual Assignment</div>
-        <p data-i18n="wm9qg_desc">Achieved Outstanding grades for both the group application (with group presentation) and the individual application with critical reflection report. Developed AI and data mining solutions demonstrating strong analytical and applied skills. Communicate and collaborate with International students for a group project</p>
+        <p>Achieved Outstanding grades for both the group application (with group presentation) and the individual application with critical reflection report. Developed AI and data mining solutions demonstrating strong analytical and applied skills. Collaborated with international students on the group project.</p>
         <div class="msc-links">
           <a href="https://github.com/AlaraBagci/data-mining-group-project" class="msc-link">📂 Group Repo</a>
           <a href="https://github.com/AlaraBagci/data-mining-individual" class="msc-link">📂 Individual Repo</a>
@@ -387,9 +495,9 @@ section { padding: 5rem 2rem; }
       </div>
       <div class="msc-card">
         <div class="badge badge-distinction">🎯 Distinction Grade</div>
-        <h3 data-i18n="wm9qf_title">Programming for Artificial Intelligence</h3>
+        <h3>Programming for Artificial Intelligence</h3>
         <div class="module">WM9QF · Group Application &amp; Individual Assignment</div>
-        <p data-i18n="wm9qf_desc">Achieved Distinction grades for both the group application (with group presentation) and the individual application with critical reflection report. Built AI programming solutions showcasing software engineering and machine learning skills. Communicate and collaborate with International students for a group project</p>
+        <p>Achieved Distinction grades for both the group application (with group presentation) and the individual application with critical reflection report. Built AI programming solutions showcasing software engineering and machine learning skills. Collaborated with international students on the group project.</p>
         <div class="msc-links">
           <a href="https://github.com/AlaraBagci/student-management-system" class="msc-link">📂 Group Repo</a>
           <a href="https://github.com/AlaraBagci/public-health-dashboard" class="msc-link">📂 Individual Repo</a>
@@ -399,9 +507,9 @@ section { padding: 5rem 2rem; }
       </div>
       <div class="msc-card">
         <div class="badge badge-distinction">🎯 Distinction Grade</div>
-        <h3 data-i18n="wm9qf_title">Artificial Intelligence & Deep Learning</h3>
+        <h3>Artificial Intelligence & Deep Learning</h3>
         <div class="module">WM9B7 · Group Application &amp; Individual Assignment</div>
-        <p data-i18n="wm9qf_desc">Achieved Distinction grades for both the group application (with group presentation) and the individual application with a critical reflection report. Built deep learning solutions showcasing Azure ML Studio, PyTorch, TensorFlow, and deep learning skills. Communicate and collaborate with International students for a group project</p>
+        <p>Achieved Distinction grades for both the group application (with group presentation) and the individual application with a critical reflection report. Built deep learning solutions showcasing Azure ML Studio, PyTorch, TensorFlow, and deep learning skills. Collaborated with international students on the group project.</p>
         <div class="msc-links">
           <a href="https://github.com/AlaraBagci/WM9B7-individualProject" class="msc-link">📂 Individual Repo</a>
           <a href="https://drive.google.com/file/d/1mMTlMQ_vYtEa9EnTg2imwcBb6W703RTG/view?usp=sharing" class="msc-link">📄 Report</a>
@@ -409,9 +517,9 @@ section { padding: 5rem 2rem; }
       </div>
       <div class="msc-card">
         <div class="badge badge-distinction">🎯 Distinction Grade</div>
-        <h3 data-i18n="wm9qf_title">Fundamentals of Artificial Intelligence Research, Development and Management</h3>
+        <h3>Fundamentals of Artificial Intelligence Research, Development and Management</h3>
         <div class="module">WM9Q1 · Individual Presentation &amp; Individual Assignment</div>
-        <p data-i18n="wm9qf_desc">Achieved Distinction grades for both the individual presentation with a research proposal. Built an AI solution for a real-world use case, showcasing business understanding, cost management, AI research, consulting and presentation skills. Delivered the presentation to both technical and non-technical audiences and convinced them about the AI tool.</p>
+        <p>Achieved Distinction grades for the individual presentation and the research proposal report. Built an AI solution for a real-world use case, showcasing business understanding, cost management, AI research, consulting and presentation skills. Delivered the presentation to both technical and non-technical audiences and convinced them about the AI tool.</p>
         <div class="msc-links">
           <a href="https://drive.google.com/file/d/1Ik1r7H8-Bmj8lP5Zmixw5Nbe_y02Qs4E/view?usp=sharing" class="msc-link">🖥️ Presentation</a>
           <a href="https://drive.google.com/file/d/1orzHb9QQI2OSeX9hLU_mnuwDGdlXv0Yy/view?usp=sharing" class="msc-link">📄 Report</a>
@@ -419,9 +527,9 @@ section { padding: 5rem 2rem; }
       </div>
       <div class="msc-card">
         <div class="badge badge-lecture">🎓 Guest Lecture</div>
-        <h3 data-i18n="lecture_title">Introduction to RAG &amp; Emerging RAG Technologies</h3>
+        <h3>Introduction to RAG &amp; Emerging RAG Technologies</h3>
         <div class="module">WMG MSc Applied AI Module</div>
-        <p data-i18n="lecture_desc">A guest lecture was co-delivered with the supervisor to MSc students, covering the fundamentals of Retrieval-Augmented Generation, Graph-RAG, and emerging techniques in the RAG ecosystem. The lecture presentation and accompanying GitHub code examples were created for students.</p>
+        <p>A guest lecture was co-delivered with the supervisor to MSc students, covering the fundamentals of Retrieval-Augmented Generation, Graph-RAG, and emerging techniques in the RAG ecosystem. The lecture presentation and accompanying GitHub code examples were created for students.</p>
         <div class="msc-links"><a href="https://github.com/AlaraBagci/warwick-rag-class" class="msc-link">📂 GitHub Codes</a></div>
       </div>
     </div>
@@ -430,51 +538,53 @@ section { padding: 5rem 2rem; }
 
 <section id="awards" class="bg-alt">
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="nav_awards">Awards &amp; Recognition</div>
-    <h2 class="section-title" data-i18n="awards_title">Achievements &amp; Scholarships</h2>
+    <div class="section-label">Awards &amp; Recognition</div>
+    <h2 class="section-title">Achievements &amp; Scholarships</h2>
     <div class="awards-grid">
-      <div class="award-card"><div class="award-icon">🏆</div><div><h4 data-i18n="aw1">Runner-Up Technology Captain of the Year</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024 · National Recognition</div></div></div>
-      <div class="award-card"><div class="award-icon">🥇</div><div><h4 data-i18n="aw2">1st Place: Digital Transformation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
-      <div class="award-card"><div class="award-icon">🥈</div><div><h4 data-i18n="aw3">2nd Place: Cost Optimisation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
-      <div class="award-card"><div class="award-icon">🥈</div><div><h4 data-i18n="aw4">2nd Place: Innovation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
-      <div class="award-card"><div class="award-icon">🥇</div><div><h4 data-i18n="aw5">Project of the Year: Digital Transformation</h4><div class="award-org">Kibar Holding Asım Kibar Mavi Damla Awards</div><div class="award-year">2023</div></div></div>
-      <div class="award-card"><div class="award-icon">🎓</div><div><h4 data-i18n="aw6">WMG Excellence Scholarship</h4><div class="award-org">University of Warwick · Top 5% of applicants</div><div class="award-year">2025</div><a href="https://drive.google.com/file/d/1blTbxEAxs_mFtmSpnipeE86I8W_RxOrA/view?usp=sharing" class="award-cert-link" data-i18n="view_cert">📜 View Certificate</a></div></div>
-      <div class="award-card"><div class="award-icon">🥉</div><div><h4 data-i18n="aw7">3rd Place: AWS PartyRock GenAI Hackathon</h4><div class="award-org">Sustainability Track · RE:GEN Project</div><div class="award-year">2025</div><a href="https://drive.google.com/file/d/1GoC8tQE7XXarHUWOJcy-t6tOY3a7zDnA/view?usp=sharing" class="award-cert-link" data-i18n="view_cert2">📜 View Certificate</a></div></div>
+      <div class="award-card"><div class="award-icon">⭐</div><div><h4>Prize for Best Performance in MSc Applied AI</h4><div class="award-org">University of Warwick, WMG · Highest overall mark in the cohort</div><div class="award-year">2026</div></div></div>
+      <div class="award-card"><div class="award-icon">🏆</div><div><h4>Runner-Up Technology Captain of the Year</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024 · National Recognition</div></div></div>
+      <div class="award-card"><div class="award-icon">🥇</div><div><h4>1st Place: Digital Transformation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
+      <div class="award-card"><div class="award-icon">🥈</div><div><h4>2nd Place: Cost Optimisation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
+      <div class="award-card"><div class="award-icon">🥈</div><div><h4>2nd Place: Innovation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
+      <div class="award-card"><div class="award-icon">🥇</div><div><h4>Project of the Year: Digital Transformation</h4><div class="award-org">Kibar Holding Asım Kibar Mavi Damla Awards</div><div class="award-year">2023</div></div></div>
+      <div class="award-card"><div class="award-icon">🎓</div><div><h4>WMG Excellence Scholarship</h4><div class="award-org">University of Warwick · Top 5% of applicants</div><div class="award-year">2025</div><a href="https://drive.google.com/file/d/1blTbxEAxs_mFtmSpnipeE86I8W_RxOrA/view?usp=sharing" class="award-cert-link">📜 View Certificate</a></div></div>
+      <div class="award-card"><div class="award-icon">🥉</div><div><h4>3rd Place: AWS PartyRock GenAI Hackathon</h4><div class="award-org">Sustainability Track · RE:GEN Project</div><div class="award-year">2025</div><a href="https://drive.google.com/file/d/1GoC8tQE7XXarHUWOJcy-t6tOY3a7zDnA/view?usp=sharing" class="award-cert-link">📜 View Certificate</a></div></div>
     </div>
   </div>
 </section>
 
 <section id="education">
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="nav_education">Education</div>
-    <h2 class="section-title" data-i18n="edu_title">Academic Background</h2>
+    <div class="section-label">Education</div>
+    <h2 class="section-title">Academic Background</h2>
     <div class="edu-cards">
       <div class="edu-card">
         <div class="edu-icon">🎓</div>
         <div>
-          <h3 data-i18n="msc_degree">MSc Applied Artificial Intelligence (Distinction)</h3>
+          <h3>MSc Applied Artificial Intelligence (Distinction)</h3>
           <div class="uni">University of Warwick, Warwick Manufacturing Group (WMG)</div>
           <div class="date">September 2025 · September 2026</div>
           <ul class="edu-bullets">
-            <li data-i18n="edu_grad">Graduated, achieving Distinction grades in all modules</li>
-<li data-i18n="edu_scholarship">WMG Excellence Scholarship 2025: merit-based award for academic and professional excellence</li>
-            <li data-i18n="edu_diss">Dissertation: Evaluation of Retrieval Strategies for RAG-Based Systems in UK Planning Policy Documents (with Raiven)</li>
-            <li data-i18n="edu_modules">Key Modules: Advanced Machine Learning, Deep Learning, NLP, Computer Vision, MLOps, AI Ethics</li>
-            <li data-i18n="edu_guest">Guest Lecturer: Introduction to RAG and Emerging RAG Technologies</li>
+            <li>Graduated with Distinction in all modules and in the dissertation</li>
+            <li>Prize for Best Performance in MSc Applied AI, awarded for the highest overall mark in the cohort</li>
+<li>WMG Excellence Scholarship 2025: merit-based award for academic and professional excellence</li>
+            <li>Dissertation: Evaluation of Retrieval Strategies for RAG-Based Systems in UK Planning Policy Documents (with Raiven)</li>
+            <li>Modules: Fundamentals of AI and Data Mining, Programming for AI, AI and Deep Learning, AI Research, Development and Management</li>
+            <li>Guest Lecturer: Introduction to RAG and Emerging RAG Technologies</li>
           </ul>
         </div>
       </div>
       <div class="edu-card">
         <div class="edu-icon">🎓</div>
         <div>
-          <h3 data-i18n="bsc_degree">BSc Mathematical Engineering (Honours, GPA: 3.23/4.00)</h3>
+          <h3>BSc Mathematical Engineering (Honours)</h3>
           <div class="uni">Yıldız Technical University, Turkey</div>
           <div class="date">September 2019 · August 2023</div>
           <ul class="edu-bullets">
-            <li data-i18n="edu_ranking">Globally ranked Top 400 for Engineering &amp; Technology</li>
-            <li data-i18n="edu_thesis">Thesis: Detection of Cervical Cancer Using Deep Learning Techniques</li>
-            <li data-i18n="edu_core">Core Modules: Linear Algebra, Statistics, Optimisation Methods, Numerical Analysis, Deep Learning</li>
-            <li><a href="https://drive.google.com/file/d/1U5tvh1Jf1jYAxVWgyxMsqcK3IsqRiuPG/view?usp=sharing" class="edu-link" data-i18n="view_transcript">📄 View Transcript</a></li>
+            <li>Globally ranked Top 400 for Engineering &amp; Technology</li>
+            <li>Thesis: Detection of Cervical Cancer Using Deep Learning Techniques</li>
+            <li>Core Modules: Linear Algebra, Statistics, Optimisation Methods, Numerical Analysis, Deep Learning</li>
+            <li><a href="https://drive.google.com/file/d/1U5tvh1Jf1jYAxVWgyxMsqcK3IsqRiuPG/view?usp=sharing" class="edu-link">📄 View Transcript</a></li>
           </ul>
         </div>
       </div>
@@ -484,18 +594,18 @@ section { padding: 5rem 2rem; }
 
 <section class="bg-alt">
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="skills_label">Technical Skills</div>
-    <h2 class="section-title" data-i18n="skills_title">Technologies &amp; Tools</h2>
+    <div class="section-label">Technical Skills</div>
+    <h2 class="section-title">Technologies &amp; Tools</h2>
     <div class="skills-grid">
       <div class="skill-group"><h4>Machine Learning</h4><div class="skill-tags"><span class="skill-tag">XGBoost</span><span class="skill-tag">Scikit-learn</span><span class="skill-tag">Random Forest</span><span class="skill-tag">Feature Engineering</span><span class="skill-tag">Hyperparameter Tuning</span><span class="skill-tag">A/B Testing</span><span class="skill-tag">Regression</span><span class="skill-tag">Data Analysis</span><span class="skill-tag">Feature Selection</span><span class="skill-tag">Imbalanced Classification</span><span class="skill-tag">Pandas/Numpy</span><span class="skill-tag">Data Engineering</span></div></div>
       <div class="skill-group"><h4>Deep Learning &amp; AI</h4><div class="skill-tags"><span class="skill-tag">TensorFlow</span><span class="skill-tag">PyTorch</span><span class="skill-tag">Computer Vision</span><span class="skill-tag">NLP</span><span class="skill-tag">YOLOv8</span><span class="skill-tag">ONNX</span><span class="skill-tag">EfficientNet</span><span class="skill-tag">ConvNeXt</span><span class="skill-tag">MobileNet</span><span class="skill-tag">CNN</span></div></div>
-      <div class="skill-group"><h4>Generative AI &amp; LLMs</h4><div class="skill-tags"><span class="skill-tag">GPT-4</span><span class="skill-tag">Azure OpenAI</span><span class="skill-tag">RAG Architecture</span><span class="skill-tag">Prompt Engineering</span><span class="skill-tag">Graph-RAG</span><span class="skill-tag">Copilot Studio</span><span class="skill-tag">LLM Fine Tuning</span><span class="skill-tag">Indexing</span><span class="skill-tag">Knowledge Graph</span><span class="skill-tag">Vector Space</span><span class="skill-tag">Pre-trained Models</span><span class="skill-tag">Retrieval Techniques</span><span class="skill-tag">Embeddings</span><span class="skill-tag">LangGraph</span><span class="skill-tag">AI Agents</span><span class="skill-tag">Multi-Agent Systems</span><span class="skill-tag">Microsoft Foundry</span></div></div>
-      <div class="skill-group"><h4>AI Evaluation &amp; Governance</h4><div class="skill-tags"><span class="skill-tag">LLM Evaluation</span><span class="skill-tag">promptfoo</span><span class="skill-tag">RAGAS</span><span class="skill-tag">LLM-as-a-Judge</span><span class="skill-tag">Guardrails</span><span class="skill-tag">Prompt Injection Detection</span><span class="skill-tag">PII Detection</span><span class="skill-tag">Audit Trails</span><span class="skill-tag">AI Governance</span><span class="skill-tag">EU AI Act</span><span class="skill-tag">ISO/IEC 42001</span></div></div>
+      <div class="skill-group"><h4>Generative AI &amp; LLMs</h4><div class="skill-tags"><span class="skill-tag">GPT-4</span><span class="skill-tag">Azure OpenAI</span><span class="skill-tag">RAG Architecture</span><span class="skill-tag">Prompt Engineering</span><span class="skill-tag">Graph-RAG</span><span class="skill-tag">Copilot Studio</span><span class="skill-tag">LLM Fine Tuning</span><span class="skill-tag">Indexing</span><span class="skill-tag">Knowledge Graph</span><span class="skill-tag">Vector Space</span><span class="skill-tag">Pre-trained Models</span><span class="skill-tag">Retrieval Techniques</span><span class="skill-tag">Embeddings</span><span class="skill-tag">AI Agents</span><span class="skill-tag">Multi-Agent Systems</span><span class="skill-tag">Microsoft Foundry</span><span class="skill-tag">Gemini</span><span class="skill-tag">Vertex AI</span></div></div>
+      <div class="skill-group"><h4>AI Evaluation</h4><div class="skill-tags"><span class="skill-tag">LLM Evaluation</span><span class="skill-tag">promptfoo</span><span class="skill-tag">RAGAS</span><span class="skill-tag">LLM-as-a-Judge</span><span class="skill-tag">Benchmark Design</span><span class="skill-tag">Retrieval Metrics</span><span class="skill-tag">CI Evaluation Checks</span></div></div>
       <div class="skill-group"><h4>MLOps &amp; Cloud</h4><div class="skill-tags"><span class="skill-tag">Azure ML</span><span class="skill-tag">MLflow</span><span class="skill-tag">Docker</span><span class="skill-tag">CI/CD</span><span class="skill-tag">Azure DevOps</span><span class="skill-tag">GitHub Actions</span><span class="skill-tag">Azure Synapse</span><span class="skill-tag">Kubernetes</span></div></div>
-      <div class="skill-group"><h4 data-i18n="sk_prog">Programming</h4><div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">C#</span><span class="skill-tag">SQL</span><span class="skill-tag">Flask</span><span class="skill-tag">FastAPI</span><span class="skill-tag">.NET Core</span></div></div>
-      <div class="skill-group"><h4 data-i18n="sk_arch">Architecture &amp; Data Modelling</h4><div class="skill-tags"><span class="skill-tag">System Architecture Design</span><span class="skill-tag">Data Modelling</span><span class="skill-tag">Schema Design</span><span class="skill-tag">ETL Pipelines</span><span class="skill-tag">Data Validation</span><span class="skill-tag">PostgreSQL</span></div></div>
+      <div class="skill-group"><h4>Programming</h4><div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">TypeScript</span><span class="skill-tag">C#</span><span class="skill-tag">SQL</span><span class="skill-tag">Flask</span><span class="skill-tag">FastAPI</span><span class="skill-tag">.NET Core</span></div></div>
+      <div class="skill-group"><h4>Architecture &amp; Data Modelling</h4><div class="skill-tags"><span class="skill-tag">System Architecture Design</span><span class="skill-tag">Data Modelling</span><span class="skill-tag">Schema Design</span><span class="skill-tag">ETL Pipelines</span><span class="skill-tag">Data Validation</span><span class="skill-tag">PostgreSQL</span></div></div>
 
-<div class="skill-group"><h4 data-i18n="sk_enterprise">Enterprise Integration</h4><div class="skill-tags"><span class="skill-tag">SAP</span><span class="skill-tag">Microsoft Fabric</span><span class="skill-tag">REST APIs</span><span class="skill-tag">Power Platform</span><span class="skill-tag">Power Automate</span><span class="skill-tag">Streamlit</span><span class="skill-tag">Redis</span></div></div>
+<div class="skill-group"><h4>Enterprise Integration</h4><div class="skill-tags"><span class="skill-tag">SAP</span><span class="skill-tag">Microsoft Fabric</span><span class="skill-tag">REST APIs</span><span class="skill-tag">Power Platform</span><span class="skill-tag">Power Automate</span><span class="skill-tag">Streamlit</span><span class="skill-tag">Redis</span></div></div>
       <div class="skill-group"><h4>Developer Tools</h4><div class="skill-tags"><span class="skill-tag">VS Code</span><span class="skill-tag">Cursor</span><span class="skill-tag">Claude Code</span><span class="skill-tag">Git</span><span class="skill-tag">GitHub</span></div></div>
     </div>
   </div>
@@ -503,28 +613,27 @@ section { padding: 5rem 2rem; }
 
 <section>
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="extra_label">Extracurricular</div>
-    <h2 class="section-title" data-i18n="extra_title">Beyond the Code</h2>
+    <div class="section-label">Extracurricular</div>
+    <h2 class="section-title">Beyond the Code</h2>
     <div class="extra-grid">
       <div class="extra-card">
-        <h4>🔐 Google Cloud x NatWest: Secure Intelligence Frontier Hackathon</h4>
-        <p data-i18n="google_hack_desc">Developed a high-level AI coding agent composed of 11 specialised sub-agents. The system acts as an AI coding assistant that secures code, enforces best practices, and includes ethics and security vulnerability checks. Built a comprehensive technology stack that the judges praised highly, with an accompanying demo video. Built with international teammates from WMG MSc Applied AI.</p>
-        <div class="extra-links"><a href="#" class="msc-link">📂 GitHub Repo</a><a href="#" class="msc-link">🎬 Demo Video</a></div>
+        <h4>🔐 Forge: Google Cloud x NatWest Secure Intelligence Frontier Hackathon</h4>
+        <p>Co-built Forge with a team from WMG MSc Applied AI: a coding assistant that turns one idea prompt into tested, production-ready code with security and ethics built in. Eleven YAML-configured agents and nine tools run a six-phase pipeline (planning, architecture, a security and dependency check before any code, test-driven building, a four-agent audit after the code, and a final review). Scanning covers OWASP and CWE, leaked personal data and secrets, and ethics under UK GDPR and the EU AI Act. A recovery agent restarts a crashed run from its execution trace. It runs on Vertex AI with Gemini 2.5 Pro and Google's A2A protocol, and ships as a VS Code extension with a live dashboard. The judges praised the technology stack, and the team made a demo video.</p>
         <div class="extra-meta">Google Cloud · NatWest · WMG Venture Studio · 2026</div>
       </div>
       <div class="extra-card">
         <h4>🥉 AWS PartyRock GenAI Hackathon: RE:GEN</h4>
-        <p data-i18n="aws_hack_desc">Secured 3rd place in the Sustainability Track. Developed RE:GEN, a multimodal AI assistant that analyses photos of household items, identifies local disposal rules, and provides creative upcycling suggestions. Designed to bridge the gap between complex waste regulations and sustainable consumer habits in the UK. Built with teammates Dilara Bayram and Rahulsivanand S, representing WMG, University of Warwick.</p>
+        <p>Secured 3rd place in the Sustainability Track. Developed RE:GEN, a multimodal AI assistant that analyses photos of household items, identifies local disposal rules, and provides creative upcycling suggestions. Designed to bridge the gap between complex waste regulations and sustainable consumer habits in the UK. Built with teammates Dilara Bayram and Rahulsivanand S, representing WMG, University of Warwick.</p>
         <div class="extra-meta">Amazon Web Services · Sustainability Track · 2025</div>
       </div>
       <div class="extra-card">
-        <h4 data-i18n="guest_lect_title">🎤 Guest Lecturer: University of Warwick</h4>
-        <p data-i18n="guest_lect_desc">Co-delivered a MSc-level lecture on Introduction to RAG and Emerging RAG Technologies, sharing practical insights from the award-winning K-Bot enterprise deployment. Created the presentation slides and GitHub code repository for student use.</p>
+        <h4>🎤 Guest Lecturer: University of Warwick</h4>
+        <p>Co-delivered a MSc-level lecture on Introduction to RAG and Emerging RAG Technologies, sharing practical insights from the award-winning K-Bot enterprise deployment. Created the presentation slides and GitHub code repository for student use.</p>
         <div class="extra-meta">WMG Applied AI Programme · 2026</div>
       </div>
       <div class="extra-card">
-        <h4 data-i18n="mentor_title">👩‍🏫 Mentorship &amp; Leadership</h4>
-        <p data-i18n="mentor_desc">Mentored 3 junior engineers on ML best practices, Azure services, and production deployment workflows. Led cross-functional coordination with logistics, sales, HR, IT, and SAP teams across multiple enterprise AI projects at Kibar Holding.</p>
+        <h4>👩‍🏫 Mentorship &amp; Leadership</h4>
+        <p>Mentored 3 junior engineers on ML best practices, Azure services, and production deployment workflows. Led cross-functional coordination with logistics, sales, HR, IT, and SAP teams across multiple enterprise AI projects at Kibar Holding.</p>
         <div class="extra-meta">Kibar Holding · 2022 to 2025</div>
       </div>
     </div>
@@ -533,26 +642,26 @@ section { padding: 5rem 2rem; }
 
 <section>
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="personal_label">Personal</div>
-    <h2 class="section-title" data-i18n="personal_title">Interests &amp; Languages</h2>
+    <div class="section-label">Personal</div>
+    <h2 class="section-title">Interests &amp; Languages</h2>
     <div class="personal-grid">
       <div>
-        <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem;" data-i18n="hobbies_title">Hobbies &amp; Interests</h3>
+        <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem;">Hobbies &amp; Interests</h3>
         <div class="interests-list">
-          <div class="interest-item"><span class="interest-icon">🎹</span> <span data-i18n="int_piano">Playing Piano</span></div>
-          <div class="interest-item"><span class="interest-icon">🌿</span> <span data-i18n="int_nature">Nature Walking</span></div>
-          <div class="interest-item"><span class="interest-icon">🧠</span> <span data-i18n="int_psych">Psychology &amp; Human Behaviour</span></div>
-          <div class="interest-item"><span class="interest-icon">🏊</span> <span data-i18n="int_swim">Swimming</span></div>
-          <div class="interest-item"><span class="interest-icon">🎵</span> <span data-i18n="int_music">Music &amp; Festivals</span></div>
-          <div class="interest-item"><span class="interest-icon">⛺</span> <span data-i18n="int_camp">Camping</span></div>
-          <div class="interest-item"><span class="interest-icon">🏐</span> <span data-i18n="int_volley">Volleyball</span></div>
+          <div class="interest-item"><span class="interest-icon">🎹</span> <span>Playing Piano</span></div>
+          <div class="interest-item"><span class="interest-icon">🌿</span> <span>Nature Walking</span></div>
+          <div class="interest-item"><span class="interest-icon">🧠</span> <span>Psychology &amp; Human Behaviour</span></div>
+          <div class="interest-item"><span class="interest-icon">🏊</span> <span>Swimming</span></div>
+          <div class="interest-item"><span class="interest-icon">🎵</span> <span>Music &amp; Festivals</span></div>
+          <div class="interest-item"><span class="interest-icon">⛺</span> <span>Camping</span></div>
+          <div class="interest-item"><span class="interest-icon">🏐</span> <span>Volleyball</span></div>
         </div>
       </div>
       <div>
-        <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem;" data-i18n="languages_title">Languages</h3>
+        <h3 style="font-size:1rem;font-weight:700;margin-bottom:1rem;">Languages</h3>
         <div class="lang-cards">
-          <div class="lang-card"><span class="lang-flag">🇹🇷</span><div><div class="lang-name" data-i18n="lang_tr">Turkish</div><div class="lang-level" data-i18n="lang_native">Native</div></div><div class="lang-bar-container"><div class="lang-bar native"></div></div></div>
-          <div class="lang-card"><span class="lang-flag">🇬🇧</span><div><div class="lang-name" data-i18n="lang_en">English</div><div class="lang-level" data-i18n="lang_prof">Professional</div></div><div class="lang-bar-container"><div class="lang-bar professional"></div></div></div>
+          <div class="lang-card"><span class="lang-flag">🇹🇷</span><div><div class="lang-name">Turkish</div><div class="lang-level">Native</div></div><div class="lang-bar-container"><div class="lang-bar native"></div></div></div>
+          <div class="lang-card"><span class="lang-flag">🇬🇧</span><div><div class="lang-name">English</div><div class="lang-level">Professional</div></div><div class="lang-bar-container"><div class="lang-bar professional"></div></div></div>
         </div>
       </div>
     </div>
@@ -561,10 +670,11 @@ section { padding: 5rem 2rem; }
 
 <section id="contact" class="contact-section">
   <div class="section-inner fade-up">
-    <div class="section-label" data-i18n="nav_contact">Get in Touch</div>
-    <h2 class="section-title" data-i18n="contact_title">Let's Work Together</h2>
+    <div class="section-label">Get in Touch</div>
+    <h2 class="section-title">Let's Work Together</h2>
     <div class="contact-links">
       <a href="mailto:bagcialara@gmail.com" class="contact-link">✉️ bagcialara@gmail.com</a>
+      <a href="Alara_Bagci_CV.pdf" class="contact-link" download>📄 CV (PDF)</a>
       <a href="https://linkedin.com/in/alarabagci" class="contact-link" target="_blank">💼 LinkedIn</a>
       <a href="https://github.com/alarabagci" class="contact-link" target="_blank">🐙 GitHub</a>
     </div>
@@ -587,197 +697,6 @@ navLinks.querySelectorAll('a').forEach(link => { link.addEventListener('click', 
 // Fade-in
 const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1 });
 document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
-
-// Language Switcher
-const langBtn = document.getElementById('langBtn');
-const langDropdown = document.getElementById('langDropdown');
-const langFlags = { en: '🇬🇧', tr: '🇹🇷', de: '🇩🇪', es: '🇪🇸' };
-const langCodes = { en: 'EN', tr: 'TR', de: 'DE', es: 'ES' };
-
-langBtn.addEventListener('click', (e) => { e.stopPropagation(); langDropdown.classList.toggle('open'); });
-document.addEventListener('click', () => { langDropdown.classList.remove('open'); });
-
-const T = {
-tr: {
-role0:"YZ Mühendisi",
-fin_company:"Monq (Fintech Girişimi), Londra, İngiltere",
-card_current:"YZ Mühendisi, Monq",
-fin_title:"💼 Bir Fintech Girişimi için YZ Katmanı Kurmak",
-fin_desc:"Erken aşamadaki girişim Monq'ta YZ çalışmaları baştan sona yürütülüyor: seçenekler araştırılıyor, yaklaşım belirleniyor ve yazılım mühendisleriyle birlikte geliştiriliyor. LLM özelliklerinin ana ürüne dokunmadan değişebilmesi için ayrı bir YZ servis katmanı ve bir bilgi grafiği üzerinde Graph-RAG kullanan LangGraph çoklu ajan akışları geliştiriliyor. Promptların, erişimin ve ajanların yayından önce test edilmesi için GitHub CI/CD hattında promptfoo ve RAGAS tabanlı bir değerlendirme altyapısı kuruluyor. Her LLM çağrısı prompt injection ve kişisel veri (PII) kontrollerinden geçiyor; her prompt, model sürümü, çıktı ve metrik kayıt altına alınıyor. Bu denetim izi, EU AI Act, ISO/IEC 42001 ve FCA gerekliliklerine yönelik çalışmaları destekliyor. Günlük geliştirmede VS Code, Cursor ve Claude Code kullanılıyor.",
-edu_grad:"Distinction ile mezun oldum; tüm derslerde Distinction notu aldım",
-sk_arch:"Mimari ve Veri Modelleme",
-  nav_about:"Hakkımda", nav_experience:"Deneyim", nav_academic:"Akademik", nav_awards:"Ödüller", nav_education:"Eğitim", nav_contact:"İletişim",
-  hero_title_accent:"Mühendisi", hero_sub:"Üretim ML sistemleri, RAG ve LLM uygulamaları geliştirmede 3+ yıllık deneyime sahip YZ ve ML mühendisi. Şu anda Londra merkezli fintech girişimi Monq'ta YZ çalışmalarını yürütüyor. Warwick Üniversitesi Uygulamalı Yapay Zeka Yüksek Lisans mezunu (Distinction) ve WMG Mükemmellik Bursiyeri.",
-  stat_systems:"Üretim Sistemi", stat_global:"Küresel Ödül", stat_uk:"İngiltere Ulusal Ödül", stat_turkey:"Türkiye Ulusal Ödül", stat_enterprise:"Kurumsal Ödül",
-  btn_contact:"İletişime Geç", btn_portfolio:"Portföyü Görüntüle", card_role:"YZ/ML Mühendisi",
-  card_msc:"Uygulamalı YZ Yüksek Lisans (Distinction), Warwick Üniversitesi", card_scholarship:"WMG Mükemmellik Bursu (İlk %5)", card_captain:"Yılın Teknoloji Kaptanı İkincisi 2024", card_location:"Londra, İngiltere", card_research:"Raiven ile RAG Araştırması",
-  about_p1:"Londra merkezli, güçlü matematik altyapısı ve üretim deneyimine sahip bir YZ ve Makine Öğrenmesi Mühendisi. Warwick Üniversitesi'nde Uygulamalı Yapay Zeka Yüksek Lisansı tüm derslerde Distinction notuyla tamamlandı ve rekabetçi WMG Mükemmellik Bursu kazanıldı. Londra'daki fintech girişimi Monq'ta YZ çalışmaları şu anda yürütülüyor; her model çağrısı için Graph-RAG kullanan LLM ajanları, değerlendirme altyapıları, güvenlik kontrolleri ve denetim kayıtları geliştiriliyor.",
-  about_p2:"Assan Bilişim'de (Kibar Holding, Türkiye) 3+ yıl boyunca enerji tahmini, bilgisayarlı görü kalite denetimi, kurumsal RAG sohbet botları, tahmine dayalı kalite modelleri ve lojistik optimizasyonunu kapsayan üretim seviyesinde ML sistemleri tasarlandı ve devreye alındı. Her proje ölçülebilir iş etkisi sağladı ve çalışmalar, 2024 Yılın Teknoloji Kaptanı İkincisi dahil 5 ulusal teknoloji ödülüyle takdir edildi.",
-  about_p3:"Endüstri ortağı Raiven ile yürütülen tez, İngiltere planlama politikası belgeleri üzerinde RAG sistemleri için erişim stratejilerini değerlendirdi. Hibrit arama ve yeniden sıralama, hiyerarşik parçalama ve Graph-RAG dahil 11 RAG kurulumunu karşılaştıran bir benchmark geliştirildi; genel, hukuki ve ince ayarlı gömme modelleri RAGAS ile karşılaştırıldı. Ayrıca Warwick'te yüksek lisans öğrencilerine RAG'a Giriş ve Gelişen RAG Teknolojileri üzerine konuk ders verildi.",
-  hl_ml:"Üretim ML", hl_ml_desc:"Veri mühendisliğinden dağıtım ve izlemeye kadar uçtan uca ML sistemleri", hl_rag:"Üretken YZ ve Ajanlar", hl_rag_desc:"Değerlendirme, güvenlik kontrolleri ve denetim kayıtlarıyla LLM ajanları, Graph-RAG ve RAG sistemleri", hl_cv:"Bilgisayarlı Görü", hl_cv_desc:"Üretimde <100ms gecikmeyle gerçek zamanlı hata tespiti", hl_ds:"Veri Bilimi", hl_ds_desc:"İstatistiksel modelleme, tahmin ve eyleme dönüştürülebilir iş içgörüleri",
-  exp_title:"Kurumsal YZ Çözümleri", exp_desc:"Fintech alanında YZ mühendisliğinden, büyük bir sanayi holdingindeki üretim ML sistemlerine ve bir dijital ajanstaki arka uç geliştirmeye.",
-  role1:"Veri Bilimci / ML Mühendisi / Üretken YZ Mühendisi", role2:"Arka Uç Geliştirici (Staj)",
-  kbot_desc:"HR ve BT departmanlarında 1.200+ çalışana hizmet veren GPT-4 destekli RAG sohbet botu K-Bot'un tüm yaşam döngüsünü yönettim. Teknik gereksinimleri iş süreçleriyle uyumlu hale getirmek için HR, Veri Ambarı ve ERP ekipleriyle kapsam belirleme toplantıları yürüttüm. Erişim katmanını Azure OpenAI (artık Microsoft Foundry'nin parçası) üzerinde, iç politika, prosedür ve BT dokümanları üzerinde vektör ve anlamsal arama ile kurdum. Sohbet akışını Microsoft Copilot Studio'da, arayüzleri Power Apps'te, entegrasyon ve veri akışlarını Power Automate ile geliştirdim; doküman işleme için Azure AI hizmetlerini kullandım. Microsoft Teams ve SAP üzerinden, güvenli bir Flask API'ye bağlı Streamlit portalıyla yayına aldım. Benimsenmeyi artırmak için teknik olmayan sunumlar ve YZ okuryazarlığı atölyeleri düzenledim.",
-  kbot_impact:"Etki: Operasyonel iş yükünde %50 azalma · 3 kat daha hızlı bilgi erişimi · %85+ kullanıcı memnuniyeti · 3 ulusal teknoloji ödülü",
-  energy_desc:"Türkiye'nin ulusal elektrik tüketimi ve piyasa takas fiyatlarını tahmin etmek için üretim XGBoost regresyon modelleri geliştirdim. Azure'da Synapse Analytics, Azure ML ve MLflow entegre eden uçtan uca otomatik MLOps hattı oluşturdum. Azure DevOps ile CI/CD dağıtımı otomatikleştirdim. QlikSense panoları ile gerçek zamanlı KPI takibi sağladım.",
-  energy_impact:"Etki: %2 kar marjı artışı · £250K+ yıllık gelir artışı · %92 tahmin doğruluğu · %18 tahmin hatasında azalma · 2023 Yılın Projesi",
-  cv_title:"👁️ Bilgisayarlı Görü ile Hata Tespiti", cv_desc:"Üretim hatlarında yüzey ve yapısal hataların otomatik görsel denetimi için gerçek zamanlı YOLOv8 hata tespit sistemi geliştirdim. 15.000+ etiketli görüntü üzerinde eğitildi, %94 hassasiyet elde etti, <100ms gecikme ile ONNX formatında edge dağıtımı yapıldı.",
-  cv_impact:"Etki: Hata tespitinde %30 iyileşme · Manuel kalite kontrollerinin ortadan kaldırılması · Hatalı sevkiyatların önlenmesi",
-  quality_title:"🏭 Ürün Kalite Tahmini", quality_desc:"47 üretim parametresine dayalı olarak sevkiyat öncesi ürün kalite sonuçlarını tahmin etmek için %89 F1-skoru elde eden çok sınıflı XGBoost sınıflandırma modelleri geliştirdim. SAP ve Microsoft Fabric ile Flask API üzerinden entegre ettim.",
-  quality_impact:"Etki: Yeniden işlemede %23 azalma · Üretim gecikmelerinin minimuma indirilmesi · Hatalı sevkiyatların önlenmesi",
-  logistics_title:"📦 3D Lojistik Optimizasyonu", logistics_desc:"Sıra, ağırlık dağılımı, hacim kullanımı ve yük stabilitesi dahil çok boyutlu kısıtlamaları dengeleyen bir paketleme optimizasyon algoritması oluşturdum (200+ kısıt). SAP entegrasyonlu Flask API ile dağıttım.",
-  logistics_impact:"Etki: Kamyon kullanımında %15 iyileşme · Manuel planlamada %60 azalma · Tüm yurt içi sevkiyatların standardizasyonu",
-  frank_title:"💻 Ölçeklenebilir Web Uygulama Geliştirme", frank_desc:".NET Core kullanarak ölçeklenebilir web uygulamaları geliştirdim ve bakımını yaptım. Veritabanı yapıları oluşturdum ve optimize edilmiş SQL sorguları yazdım. UX tasarımcılarıyla işbirliği yaparak tasarım gereksinimlerini verimli sistem mantığına dönüştürdüm. Çevik ortamda uzaktan çalıştım.",
-  acad_title:"Araştırma, Ders Çalışmaları ve Öğretim", acad_desc:"Warwick Üniversitesi'nde tez araştırması, üstün ders çalışmaları ve konuk öğretim.",
-  badge_diss:"🔬 Tez (Tamamlandı)", diss_title:"İngiltere Planlama Politikası Belgelerinde RAG Tabanlı Sistemler için Erişim Stratejilerinin Değerlendirilmesi", diss_module:"Raiven ile Endüstri İşbirliği",
-  diss_desc:"245 İngiltere planlama politikası belgesi üzerinde 11 RAG kurulumunu karşılaştıran bir benchmark geliştirdim: yoğun (dense) arama, yeniden sıralamalı hibrit anahtar kelime ve yoğun arama, farklı boyutlarda hiyerarşik parçalama ve regex tabanlı ile LLM ile çıkarılmış bilgi grafikleriyle Graph-RAG. Genel BGE, LEGAL-BERT ve planlama metinleriyle ince ayar yapılmış bir BGE modelini karşılaştırdım; tüm kurulumları 60 tek adımlı ve 30 çok adımlı soru üzerinde RAGAS ve özel bir atıf kalitesi metriğiyle değerlendirdim. Raiven ekibiyle haftalık mimari toplantıları yaptım.",
-  coming_soon:"GitHub (Yakında)", wm9qg_title:"YZ ve Veri Madenciliğinin Temelleri", wm9qg_desc:"Hem grup uygulaması hem de bireysel uygulama için Üstün notlar aldım. YZ ve veri madenciliği çözümleri geliştirdim. Uluslararası öğrencilerle grup projesi için işbirliği yaptım.",
-  wm9qf_title:"Yapay Zeka için Programlama", wm9qf_desc:"Hem grup uygulaması hem de bireysel uygulama için Üstün notlar aldım. Yazılım mühendisliği ve makine öğrenmesi becerilerini sergileyen YZ programlama çözümleri oluşturdum. Uluslararası öğrencilerle grup projesi için işbirliği yaptım.",
-  lecture_title:"RAG'a Giriş ve Gelişen RAG Teknolojileri", lecture_desc:"Danışmanla birlikte yüksek lisans öğrencilerine konuk ders verildi; Retrieval-Augmented Generation'ın temelleri, Graph-RAG ve RAG ekosistemindeki gelişen teknikler ele alındı. Ders sunumu ve öğrenciler için GitHub kod örnekleri hazırlandı.",
-  awards_title:"Başarılar ve Burslar", aw1:"Yılın Teknoloji Kaptanı İkincisi", aw2:"1. Sıra: Dijital Dönüşüm", aw3:"2. Sıra: Maliyet Optimizasyonu", aw4:"2. Sıra: İnovasyon", aw5:"Yılın Projesi: Dijital Dönüşüm", aw6:"WMG Mükemmellik Bursu", aw7:"3. Sıra: AWS PartyRock GenAI Hackathon",
-  view_cert:"📜 Sertifikayı Görüntüle", view_cert2:"📜 Sertifikayı Görüntüle",
-  edu_title:"Akademik Geçmiş", msc_degree:"Uygulamalı Yapay Zeka Yüksek Lisansı (Distinction)", bsc_degree:"Matematik Mühendisliği Lisansı (Onur, GNO: 3.23/4.00)",
-  edu_scholarship:"WMG Mükemmellik Bursu 2025: akademik ve mesleki mükemmellik için liyakat tabanlı ödül",
-  edu_diss:"Tez: İngiltere Planlama Politikası Belgelerinde RAG Tabanlı Sistemler için Erişim Stratejilerinin Değerlendirilmesi (Raiven ile)",
-  edu_modules:"Temel Dersler: İleri Makine Öğrenmesi, Derin Öğrenme, Doğal Dil İşleme, Bilgisayarlı Görü, MLOps, YZ Etiği",
-  edu_guest:"Konuk Öğretim Görevlisi: RAG'a Giriş ve Gelişen RAG Teknolojileri",
-  edu_ranking:"Mühendislik ve Teknoloji alanında dünya genelinde ilk 400'de", edu_thesis:"Tez: Derin Öğrenme Teknikleri ile Rahim Ağzı Kanseri Tespiti",
-  edu_core:"Temel Dersler: Lineer Cebir, İstatistik, Optimizasyon Yöntemleri, Sayısal Analiz, Derin Öğrenme", view_transcript:"📄 Transkripti Görüntüle",
-  skills_label:"Teknik Beceriler", skills_title:"Teknolojiler ve Araçlar", sk_prog:"Programlama", sk_enterprise:"Kurumsal Entegrasyon",
-  extra_label:"Ders Dışı", extra_title:"Kodun Ötesinde",
-  google_hack_desc:"11 uzmanlaşmış alt ajandan oluşan üst düzey bir YZ kodlama ajanı geliştirdim. Sistem kodun güvenliğini sağlayan, en iyi uygulamaları uygulayan ve etik ile güvenlik açığı kontrolleri içeren bir YZ kodlama asistanı olarak çalışıyor. WMG Uygulamalı YZ Yüksek Lisans programından uluslararası takım arkadaşlarıyla oluşturuldu.",
-  aws_hack_desc:"Sürdürülebilirlik Kategorisinde 3. olduk. Ev eşyalarının fotoğraflarını analiz eden, yerel atık kurallarını belirleyen ve yaratıcı geri dönüşüm önerileri sunan çok modlu bir YZ asistanı olan RE:GEN'i geliştirdik. WMG, Warwick Üniversitesi'ni temsilen Dilara Bayram ve Rahulsivanand S ile birlikte oluşturduk.",
-  guest_lect_title:"🎤 Konuk Öğretim Görevlisi: Warwick Üniversitesi", guest_lect_desc:"RAG'a Giriş ve Gelişen RAG Teknolojileri konusunda yüksek lisans düzeyinde konuk ders verdim. Sunum slaytlarını ve öğrenci kullanımı için GitHub kod deposunu hazırladım.",
-  mentor_title:"👩‍🏫 Mentorluk ve Liderlik", mentor_desc:"3 genç mühendise ML en iyi uygulamaları, Azure hizmetleri ve üretim dağıtım iş akışları konusunda mentorluk yaptım. Kibar Holding'de birden fazla kurumsal YZ projesinde lojistik, satış, İK, BT ve SAP ekipleriyle çapraz fonksiyonel koordinasyonu yönettim.",
-  personal_label:"Kişisel", personal_title:"İlgi Alanları ve Diller", hobbies_title:"Hobiler ve İlgi Alanları", languages_title:"Diller",
-  int_piano:"Piyano Çalma", int_nature:"Doğa Yürüyüşü", int_psych:"Psikoloji ve İnsan Davranışı", int_swim:"Yüzme", int_music:"Müzik ve Festivaller", int_camp:"Kamp", int_volley:"Voleybol",
-  lang_tr:"Türkçe", lang_en:"İngilizce", lang_native:"Ana Dil", lang_prof:"Profesyonel",
-  contact_title:"Birlikte Çalışalım", },
-de: {
-role0:"KI-Ingenieurin",
-fin_company:"Monq (Fintech-Startup), London, UK",
-card_current:"KI-Ingenieurin, Monq",
-fin_title:"💼 Aufbau der KI-Schicht für ein Fintech-Startup",
-fin_desc:"Bei Monq, einem Startup in der Frühphase, wird KI von Anfang bis Ende verantwortet: Optionen werden recherchiert, der Ansatz wird festgelegt und gemeinsam mit den Softwareentwicklern umgesetzt. Eine eigene KI-Serviceschicht wird aufgebaut, damit sich LLM-Funktionen ändern lassen, ohne das Hauptprodukt anzufassen, außerdem Multi-Agenten-Workflows in LangGraph, die Graph-RAG über einen Wissensgraphen nutzen. Ein Evaluations-Harness mit promptfoo und RAGAS wird in der GitHub-CI/CD-Pipeline eingerichtet, damit Prompts, Retrieval und Agenten vor dem Release getestet werden. Jeder LLM-Aufruf durchläuft Prüfungen auf Prompt Injection und personenbezogene Daten (PII), und jeder Prompt, jede Modellversion, jede Ausgabe und jede Metrik wird protokolliert. Dieser Audit-Trail unterstützt die Arbeit in Richtung EU AI Act, ISO/IEC 42001 und FCA-Anforderungen. Im Alltag wird mit VS Code, Cursor und Claude Code entwickelt.",
-edu_grad:"Mit Auszeichnung abgeschlossen, Bestnoten (Distinction) in allen Modulen",
-sk_arch:"Architektur & Datenmodellierung",
-  nav_about:"Über mich", nav_experience:"Erfahrung", nav_academic:"Akademisch", nav_awards:"Auszeichnungen", nav_education:"Ausbildung", nav_contact:"Kontakt",
-  hero_title_accent:"Ingenieurin", hero_sub:"KI- und ML-Ingenieurin mit 3+ Jahren Erfahrung in produktiven ML-Systemen, RAG- und LLM-Anwendungen. Leitet derzeit die KI-Arbeit bei Monq, einem Fintech-Startup in London. MSc-Absolventin in Angewandter KI an der University of Warwick (Auszeichnung) und WMG Excellence-Stipendiatin.",
-  stat_systems:"Produktionssysteme", stat_global:"Globale Auszeichnung", stat_uk:"UK Nationale Auszeichnung", stat_turkey:"Türkische Nationale Auszeichnungen", stat_enterprise:"Unternehmensauszeichnung",
-  btn_contact:"Kontakt aufnehmen", btn_portfolio:"Portfolio ansehen", card_role:"KI/ML-Ingenieurin",
-  card_msc:"MSc Angewandte KI (Auszeichnung), University of Warwick", card_scholarship:"WMG Excellence-Stipendium (Top 5%)", card_captain:"Technologie-Kapitän Zweite 2024", card_location:"London, UK", card_research:"RAG-Forschung mit Raiven",
-  about_p1:"KI- und Machine-Learning-Ingenieurin in London mit fundiertem mathematischem Hintergrund und praktischer Produktionserfahrung. Der MSc in Angewandter Künstlicher Intelligenz an der University of Warwick wurde mit Bestnoten (Distinction) in allen Modulen abgeschlossen, und das WMG Excellence-Stipendium wurde verliehen. Bei Monq, einem Fintech-Startup in London, wird die KI-Arbeit derzeit geleitet; dabei werden LLM-Agenten mit Graph-RAG, Evaluations-Harnesses, Guardrails und Audit-Logging für jeden Modellaufruf entwickelt.",
-  about_p2:"Bei Assan Bilişim (Kibar Holding, Türkei) wurden über 3 Jahre produktionsreife ML-Systeme entworfen und eingeführt, von Energieprognosen, Qualitätsprüfung per Computer Vision und RAG-Chatbots für Unternehmen bis zu prädiktiven Qualitätsmodellen und Logistikoptimierung. Jedes Projekt brachte messbaren Geschäftsnutzen, und die Arbeit wurde mit 5 nationalen Technologiepreisen ausgezeichnet, darunter Technology Captain Runner-Up 2024.",
-  about_p3:"Die Masterarbeit, in Zusammenarbeit mit dem Industriepartner Raiven, bewertete Retrieval-Strategien für RAG-Systeme anhand britischer Planungsdokumente. Es wurde ein Benchmark entwickelt, der 11 RAG-Varianten vergleicht, darunter hybride Suche mit Reranking, hierarchisches Chunking und Graph-RAG, und allgemeine, juristische und feinabgestimmte Embedding-Modelle wurden mit RAGAS verglichen. Außerdem wurde an der Warwick eine Gastvorlesung zu RAG und neuen RAG-Technologien mitgestaltet.",
-  hl_ml:"Produktions-ML", hl_ml_desc:"End-to-End ML-Systeme vom Data Engineering bis zur Bereitstellung", hl_rag:"GenAI & Agenten", hl_rag_desc:"LLM-Agenten, Graph-RAG und RAG-Systeme mit Evaluation, Guardrails und Audit-Logging", hl_cv:"Computer Vision", hl_cv_desc:"Echtzeit-Fehlererkennung mit <100ms Latenz in der Fertigung", hl_ds:"Data Science", hl_ds_desc:"Statistische Modellierung, Prognosen und umsetzbare Geschäftseinblicke",
-  exp_title:"Enterprise-KI-Lösungen", exp_desc:"Von KI-Engineering im Fintech-Bereich und ML-Produktionssystemen bei einem großen Industriekonzern bis zur Backend-Entwicklung bei einer Digitalagentur.",
-  role1:"Data Scientist / ML-Ingenieurin / GenAI-Ingenieurin", role2:"Backend-Entwicklerin (Praktikum)",
-  kbot_desc:"Leitete den gesamten Lebenszyklus von K-Bot, einem GPT-4-gestützten RAG-Chatbot für 1.200+ Mitarbeiter in HR und IT. Führte Scoping-Workshops mit HR-, Data-Warehouse- und ERP-Teams durch, um technische Anforderungen mit den Geschäftsprozessen abzustimmen. Baute das Retrieval auf Azure OpenAI (heute Teil von Microsoft Foundry) mit Vektor- und semantischer Suche über interne Richtlinien, Prozesse und IT-Dokumentation. Entwickelte den Chat-Ablauf in Microsoft Copilot Studio, Oberflächen in Power Apps und Power-Automate-Workflows für Integrationen und Datenflüsse; Azure AI Services für die Dokumentenverarbeitung. Bereitgestellt über Microsoft Teams und SAP sowie ein Streamlit-Portal mit sicherer Flask-API. Führte Präsentationen und KI-Workshops für nicht-technische Mitarbeitende durch.",
-  kbot_impact:"Wirkung: 50% Reduzierung der Arbeitslast · 3x schnellerer Informationszugang · 85%+ Nutzerzufriedenheit · 3 nationale Technologiepreise",
-  energy_desc:"Entwickelte XGBoost-Regressionsmodelle zur Prognose des nationalen Stromverbrauchs und der Marktpreise der Türkei. Baute eine automatisierte MLOps-Pipeline auf Azure mit Synapse Analytics, Azure ML und MLflow. Automatisierte CI/CD-Bereitstellung über Azure DevOps.",
-  energy_impact:"Wirkung: 2% Gewinnmargensteigerung · £250K+ jährlicher Umsatzanstieg · 92% Prognosegenauigkeit · Projekt des Jahres 2023",
-  cv_title:"👁️ Computer-Vision-Fehlererkennung", cv_desc:"Entwickelte ein Echtzeit-YOLOv8-System für automatische visuelle Inspektion von Fertigungsdefekten. Trainiert auf 15.000+ annotierten Bildern mit 94% Präzision, ONNX-Export für Edge-Deployment mit <100ms Latenz.",
-  cv_impact:"Wirkung: 30% Verbesserung der Fehlererkennung · Manuelle Qualitätskontrollen eliminiert",
-  quality_title:"🏭 Produktqualitätsprognose", quality_desc:"Entwickelte XGBoost-Klassifizierungsmodelle mit 89% F1-Score für die Vorhersage der Produktqualität vor dem Versand. Integration mit SAP über Flask API.",
-  quality_impact:"Wirkung: 23% weniger Nacharbeit · Minimierte Produktionsverzögerungen",
-  logistics_title:"📦 3D-Logistikoptimierung", logistics_desc:"Erstellte einen Bin-Packing-Optimierungsalgorithmus mit 200+ Einschränkungen. Bereitgestellt über Flask API mit SAP-Integration und interaktiver 3D-Visualisierung.",
-  logistics_impact:"Wirkung: 15% bessere LKW-Auslastung · 60% weniger manuelle Planung",
-  frank_title:"💻 Skalierbare Webanwendungsentwicklung", frank_desc:"Entwickelte und wartete skalierbare Webanwendungen mit .NET Core. Implementierte Datenbankstrukturen und optimierte SQL-Abfragen. Arbeitete remote in einem agilen Umfeld.",
-  acad_title:"Forschung, Studienarbeit & Lehre", acad_desc:"Dissertationsforschung, herausragende Studienarbeiten und Gastvorlesungen an der University of Warwick.",
-  badge_diss:"🔬 Dissertation (Abgeschlossen)", diss_title:"Bewertung von Retrieval-Strategien für RAG-basierte Systeme in britischen Planungsdokumenten", diss_module:"Industriekooperation mit Raiven",
-  diss_desc:"Entwickelte einen Benchmark, der 11 RAG-Varianten auf 245 britischen Planungsdokumenten vergleicht: Dense Search, hybride Keyword- und Dense-Suche mit Reranking, hierarchisches Chunking in verschiedenen Größen sowie Graph-RAG mit Regex-basierten und per LLM extrahierten Wissensgraphen. Verglich allgemeines BGE, LEGAL-BERT und ein auf Planungstexte feinabgestimmtes BGE-Modell und bewertete alle Varianten mit RAGAS und einer eigenen Zitierqualitäts-Metrik auf 60 Single-Hop- und 30 Multi-Hop-Fragen. Wöchentliche Architekturtreffen mit dem Team von Raiven.",
-  coming_soon:"GitHub (Demnächst)", wm9qg_title:"Grundlagen der KI und Data Mining", wm9qg_desc:"Hervorragende Noten für Gruppen- und Einzelarbeit. Entwickelte KI- und Data-Mining-Lösungen. Zusammenarbeit mit internationalen Studierenden.",
-  wm9qf_title:"Programmierung für Künstliche Intelligenz", wm9qf_desc:"Hervorragende Noten für Gruppen- und Einzelarbeit. KI-Programmierlösungen mit Software-Engineering und ML-Fähigkeiten. Zusammenarbeit mit internationalen Studierenden.",
-  lecture_title:"Einführung in RAG und neue RAG-Technologien", lecture_desc:"Gemeinsam mit dem Supervisor wurde eine Gastvorlesung für MSc-Studierende gehalten, die die Grundlagen von Retrieval-Augmented Generation, Graph-RAG und neue Techniken im RAG-Ökosystem behandelte. Die Vorlesungsfolien und begleitende GitHub-Codebeispiele wurden für die Studierenden erstellt.",
-  awards_title:"Erfolge & Stipendien", aw1:"Zweite Technologie-Kapitänin des Jahres", aw2:"1. Platz: Digitale Transformation", aw3:"2. Platz: Kostenoptimierung", aw4:"2. Platz: Innovation", aw5:"Projekt des Jahres: Digitale Transformation", aw6:"WMG Excellence-Stipendium", aw7:"3. Platz: AWS PartyRock GenAI Hackathon",
-  view_cert:"📜 Zertifikat ansehen", view_cert2:"📜 Zertifikat ansehen",
-  edu_title:"Akademischer Hintergrund", msc_degree:"MSc Angewandte Künstliche Intelligenz (Auszeichnung)", bsc_degree:"BSc Mathematische Ingenieurwissenschaften (GPA: 3,23/4,00)",
-  edu_scholarship:"WMG Excellence-Stipendium 2025: leistungsbasierte Auszeichnung", edu_diss:"Masterarbeit: Bewertung von Retrieval-Strategien für RAG-basierte Systeme in britischen Planungsdokumenten (mit Raiven)",
-  edu_modules:"Kernmodule: Fortgeschrittenes ML, Deep Learning, NLP, Computer Vision, MLOps, KI-Ethik", edu_guest:"Gastdozentin: Einführung in RAG und neue RAG-Technologien",
-  edu_ranking:"Weltweit in den Top 400 für Ingenieurwesen & Technologie", edu_thesis:"Thesis: Erkennung von Gebärmutterhalskrebs mittels Deep Learning", edu_core:"Kernmodule: Lineare Algebra, Statistik, Optimierung, Numerische Analyse, Deep Learning", view_transcript:"📄 Transkript ansehen",
-  skills_label:"Technische Fähigkeiten", skills_title:"Technologien & Tools", sk_prog:"Programmierung", sk_enterprise:"Unternehmensintegration",
-  extra_label:"Außercurricular", extra_title:"Jenseits des Codes",
-  google_hack_desc:"Entwickelte einen KI-Coding-Agenten mit 11 spezialisierten Sub-Agenten. Das System sichert Code, setzt Best Practices durch und umfasst Ethik- und Sicherheitsprüfungen. Mit internationalen Teammitgliedern des WMG MSc Programms entwickelt.",
-  aws_hack_desc:"3. Platz im Sustainability Track. Entwickelten RE:GEN, einen multimodalen KI-Assistenten für Abfallentsorgung und kreatives Upcycling. Entwickelt mit Dilara Bayram und Rahulsivanand S für WMG, University of Warwick.",
-  guest_lect_title:"🎤 Gastdozentin: University of Warwick", guest_lect_desc:"Hielt einen MSc-Gastvortrag über RAG-Einführung und neue RAG-Technologien. Erstellte Präsentationsfolien und GitHub-Repository.",
-  mentor_title:"👩‍🏫 Mentoring & Führung", mentor_desc:"Mentoring von 3 Nachwuchsingenieuren in ML-Best-Practices und Azure-Services. Leitete funktionsübergreifende Koordination bei Kibar Holding.",
-  personal_label:"Persönlich", personal_title:"Interessen & Sprachen", hobbies_title:"Hobbys & Interessen", languages_title:"Sprachen",
-  int_piano:"Klavier spielen", int_nature:"Naturwandern", int_psych:"Psychologie & menschliches Verhalten", int_swim:"Schwimmen", int_music:"Musik & Festivals", int_camp:"Camping", int_volley:"Volleyball",
-  lang_tr:"Türkisch", lang_en:"Englisch", lang_native:"Muttersprache", lang_prof:"Professionell",
-  contact_title:"Zusammenarbeiten", },
-es: {
-role0:"Ingeniera de IA",
-fin_company:"Monq (Startup Fintech), Londres, UK",
-card_current:"Ingeniera de IA, Monq",
-fin_title:"💼 Construyendo la Capa de IA para una Startup Fintech",
-fin_desc:"En Monq, una startup en fase inicial, la IA se gestiona de principio a fin: se investigan las opciones, se elige el enfoque y se construye junto a los ingenieros de software. Se está construyendo una capa de servicios de IA separada para que las funciones LLM puedan cambiar sin tocar el producto principal, junto con flujos multiagente en LangGraph que usan Graph-RAG sobre un grafo de conocimiento. Se está montando un sistema de evaluación con promptfoo y RAGAS en el pipeline de CI/CD en GitHub, para que prompts, recuperación y agentes se prueben antes de cada lanzamiento. Cada llamada a un LLM pasa por controles de prompt injection y datos personales (PII), y cada prompt, versión de modelo, salida y métrica queda registrada. Este registro de auditoría apoya el trabajo hacia el EU AI Act, ISO/IEC 42001 y los requisitos de la FCA. En el día a día se desarrolla con VS Code, Cursor y Claude Code.",
-edu_grad:"Graduada con Distinción, obteniendo calificaciones de Distinción en todos los módulos",
-sk_arch:"Arquitectura y Modelado de Datos",
-  nav_about:"Sobre mí", nav_experience:"Experiencia", nav_academic:"Académico", nav_awards:"Premios", nav_education:"Educación", nav_contact:"Contacto",
-  hero_title_accent:"Ingeniera", hero_sub:"Ingeniera de IA y ML con más de 3 años construyendo sistemas de ML en producción, RAG y aplicaciones LLM. Actualmente lidera el trabajo de IA en Monq, una startup fintech de Londres. Graduada del MSc en IA Aplicada de la Universidad de Warwick (Distinción) y becaria de Excelencia WMG.",
-  stat_systems:"Sistemas en Producción", stat_global:"Premio Global", stat_uk:"Premio Nacional UK", stat_turkey:"Premios Nacionales Turquía", stat_enterprise:"Premio Empresarial",
-  btn_contact:"Contactar", btn_portfolio:"Ver Portafolio", card_role:"Ingeniera IA/ML",
-  card_msc:"MSc IA Aplicada (Distinción), Universidad de Warwick", card_scholarship:"Beca de Excelencia WMG (Top 5%)", card_captain:"Subcampeona Capitana Tecnológica 2024", card_location:"Londres, UK", card_research:"Investigación RAG con Raiven",
-  about_p1:"Ingeniera de IA y Machine Learning con base en Londres, con una sólida formación matemática y experiencia práctica en producción. El MSc en Inteligencia Artificial Aplicada en la Universidad de Warwick se completó con Distinción en todos los módulos y se concedió la Beca de Excelencia WMG. En Monq, una startup fintech de Londres, el trabajo de IA se lidera actualmente; se están construyendo agentes LLM con Graph-RAG, sistemas de evaluación, controles de seguridad y registros de auditoría para cada llamada al modelo.",
-  about_p2:"En Assan Bilişim (Kibar Holding, Turquía), durante más de 3 años, se diseñaron y desplegaron sistemas de ML de nivel productivo que abarcan previsión energética, inspección de calidad con visión por computadora, chatbots RAG empresariales, modelos predictivos de calidad y optimización logística. Cada proyecto generó un impacto de negocio medible, y el trabajo fue reconocido con 5 premios nacionales de tecnología, incluido el subcampeonato de Technology Captain 2024.",
-  about_p3:"La tesis, en colaboración con el socio industrial Raiven, evaluó estrategias de recuperación para sistemas RAG sobre documentos de política urbanística del Reino Unido. Se construyó un benchmark que compara 11 configuraciones RAG, incluyendo búsqueda híbrida con reranking, fragmentación jerárquica y Graph-RAG, y se compararon modelos de embeddings generales, legales y ajustados con RAGAS. También se co-impartió una clase invitada sobre RAG y tecnologías RAG emergentes a estudiantes de MSc en Warwick.",
-  hl_ml:"ML en Producción", hl_ml_desc:"Sistemas ML de extremo a extremo, desde ingeniería de datos hasta despliegue", hl_rag:"GenAI y Agentes", hl_rag_desc:"Agentes LLM, Graph-RAG y sistemas RAG con evaluación, controles de seguridad y registros de auditoría", hl_cv:"Visión por Computadora", hl_cv_desc:"Detección de defectos en tiempo real con <100ms de latencia", hl_ds:"Ciencia de Datos", hl_ds_desc:"Modelado estadístico, pronósticos e insights de negocio",
-  exp_title:"Soluciones de IA Empresarial", exp_desc:"Desde ingeniería de IA en fintech y sistemas ML de producción en un gran conglomerado industrial hasta desarrollo backend en una agencia digital.",
-  role1:"Científica de Datos / Ingeniera ML / Ingeniera GenAI", role2:"Desarrolladora Backend (Prácticas)",
-  kbot_desc:"Lideré el ciclo completo de K-Bot, un chatbot RAG con GPT-4 que da servicio a más de 1.200 empleados de RR. HH. y TI. Dirigí sesiones de definición con los equipos de RR. HH., Data Warehouse y ERP para alinear los requisitos técnicos con los procesos de negocio. Construí la recuperación sobre Azure OpenAI (ahora parte de Microsoft Foundry) con búsqueda vectorial y semántica sobre políticas internas, procedimientos y documentación de TI. Desarrollé el flujo de chat en Microsoft Copilot Studio, interfaces en Power Apps y flujos de Power Automate para las integraciones y el flujo de datos; usé Azure AI Services para el procesamiento de documentos. Desplegado en Microsoft Teams y SAP, con un portal Streamlit conectado mediante una API Flask segura. Impartí presentaciones y talleres de IA para personal no técnico.",
-  kbot_impact:"Impacto: 50% reducción de carga operativa · 3x acceso más rápido a información · 85%+ satisfacción · 3 premios nacionales",
-  energy_desc:"Desarrollé modelos XGBoost de regresión para pronosticar el consumo eléctrico nacional de Turquía. Construí un pipeline MLOps automatizado en Azure con Synapse Analytics, Azure ML y MLflow. Automaticé CI/CD con Azure DevOps. Creé dashboards QlikSense para reportes en tiempo real.",
-  energy_impact:"Impacto: 2% aumento en margen de ganancia · £250K+ aumento anual de ingresos · 92% precisión de pronóstico · Proyecto del Año 2023",
-  cv_title:"👁️ Detección de Defectos por Visión Artificial", cv_desc:"Desarrollé un sistema YOLOv8 en tiempo real para inspección visual automatizada de defectos en líneas de producción. Entrenado en 15.000+ imágenes anotadas con 94% de precisión, exportado a ONNX para despliegue edge con <100ms de latencia.",
-  cv_impact:"Impacto: 30% mejora en detección de defectos · Eliminación de controles manuales",
-  quality_title:"🏭 Predicción de Calidad de Producto", quality_desc:"Desarrollé modelos XGBoost de clasificación multiclase con 89% F1-score para predicción de calidad pre-envío. Integrado con SAP vía Flask API.",
-  quality_impact:"Impacto: 23% reducción en retrabajo · Minimización de retrasos de producción",
-  logistics_title:"📦 Optimización Logística 3D", logistics_desc:"Creé un algoritmo de optimización bin-packing con 200+ restricciones. Desplegado vía Flask API con integración SAP y visualización 3D interactiva.",
-  logistics_impact:"Impacto: 15% mejora en utilización de camiones · 60% reducción en planificación manual",
-  frank_title:"💻 Desarrollo de Aplicaciones Web Escalables", frank_desc:"Desarrollé aplicaciones web escalables con .NET Core. Implementé estructuras de bases de datos y consultas SQL optimizadas. Colaboré con diseñadores UX. Trabajé remotamente en ambiente ágil.",
-  acad_title:"Investigación, Trabajos y Docencia", acad_desc:"Investigación de tesis, trabajos sobresalientes y docencia invitada en la Universidad de Warwick.",
-  badge_diss:"🔬 Tesis (Completada)", diss_title:"Evaluación de Estrategias de Recuperación para Sistemas RAG en Documentos de Política Urbanística del Reino Unido", diss_module:"Colaboración Industrial con Raiven",
-  diss_desc:"Construí un benchmark que compara 11 configuraciones RAG sobre 245 documentos de política urbanística del Reino Unido: búsqueda densa, búsqueda híbrida por palabras clave y densa con reranking, fragmentación jerárquica de distintos tamaños y Graph-RAG con grafos de conocimiento basados en regex y extraídos con LLM. Comparé BGE general, LEGAL-BERT y un modelo BGE ajustado con textos urbanísticos, y evalué cada configuración con RAGAS y una métrica propia de calidad de citas sobre 60 preguntas de un salto y 30 de varios saltos. Reuniones semanales de arquitectura con el equipo de Raiven.",
-  coming_soon:"GitHub (Próximamente)", wm9qg_title:"Fundamentos de IA y Minería de Datos", wm9qg_desc:"Obtuve calificaciones Sobresalientes en trabajo grupal e individual. Desarrollé soluciones de IA y minería de datos. Colaboración con estudiantes internacionales.",
-  wm9qf_title:"Programación para Inteligencia Artificial", wm9qf_desc:"Obtuve calificaciones de Distinción en trabajo grupal e individual. Construí soluciones de programación IA. Colaboración con estudiantes internacionales.",
-  lecture_title:"Introducción a RAG y Tecnologías RAG Emergentes", lecture_desc:"Se co-impartió con el supervisor una clase invitada a estudiantes de MSc, que cubrió los fundamentos de Retrieval-Augmented Generation, Graph-RAG y técnicas emergentes del ecosistema RAG. Se crearon la presentación de la clase y ejemplos de código en GitHub para los estudiantes.",
-  awards_title:"Logros y Becas", aw1:"Subcampeona Capitana Tecnológica del Año", aw2:"1er Lugar: Transformación Digital", aw3:"2do Lugar: Optimización de Costos", aw4:"2do Lugar: Innovación", aw5:"Proyecto del Año: Transformación Digital", aw6:"Beca de Excelencia WMG", aw7:"3er Lugar: AWS PartyRock GenAI Hackathon",
-  view_cert:"📜 Ver Certificado", view_cert2:"📜 Ver Certificado",
-  edu_title:"Formación Académica", msc_degree:"MSc Inteligencia Artificial Aplicada (Distinción)", bsc_degree:"BSc Ingeniería Matemática (Honores, GPA: 3.23/4.00)",
-  edu_scholarship:"Beca de Excelencia WMG 2025: premio basado en mérito", edu_diss:"Tesis: Evaluación de Estrategias de Recuperación para Sistemas RAG en Documentos de Política Urbanística del Reino Unido (con Raiven)",
-  edu_modules:"Módulos Clave: ML Avanzado, Deep Learning, NLP, Visión por Computadora, MLOps, Ética IA", edu_guest:"Docente Invitada: Introducción a RAG y Tecnologías RAG Emergentes",
-  edu_ranking:"Clasificada en el Top 400 mundial en Ingeniería y Tecnología", edu_thesis:"Tesis: Detección de Cáncer Cervical Usando Técnicas de Deep Learning", edu_core:"Módulos Principales: Álgebra Lineal, Estadística, Optimización, Análisis Numérico, Deep Learning", view_transcript:"📄 Ver Expediente",
-  skills_label:"Habilidades Técnicas", skills_title:"Tecnologías y Herramientas", sk_prog:"Programación", sk_enterprise:"Integración Empresarial",
-  extra_label:"Extracurricular", extra_title:"Más Allá del Código",
-  google_hack_desc:"Desarrollé un agente de codificación IA con 11 sub-agentes especializados. El sistema asegura código, aplica mejores prácticas e incluye verificaciones de ética y seguridad. Construido con compañeros internacionales del MSc en IA Aplicada de WMG.",
-  aws_hack_desc:"3er lugar en el Track de Sostenibilidad. Desarrollamos RE:GEN, un asistente IA multimodal que analiza fotos de artículos del hogar y proporciona sugerencias de reciclaje creativo. Construido con Dilara Bayram y Rahulsivanand S de WMG, Universidad de Warwick.",
-  guest_lect_title:"🎤 Docente Invitada: Universidad de Warwick", guest_lect_desc:"Impartí una clase magistral de MSc sobre RAG y tecnologías emergentes. Creé las diapositivas y el repositorio GitHub para los estudiantes.",
-  mentor_title:"👩‍🏫 Mentoría y Liderazgo", mentor_desc:"Mentoré a 3 ingenieros junior en mejores prácticas ML y servicios Azure. Lideré la coordinación interfuncional en Kibar Holding.",
-  personal_label:"Personal", personal_title:"Intereses e Idiomas", hobbies_title:"Hobbies e Intereses", languages_title:"Idiomas",
-  int_piano:"Tocar Piano", int_nature:"Caminatas en la Naturaleza", int_psych:"Psicología y Comportamiento Humano", int_swim:"Natación", int_music:"Música y Festivales", int_camp:"Camping", int_volley:"Voleibol",
-  lang_tr:"Turco", lang_en:"Inglés", lang_native:"Nativo", lang_prof:"Profesional",
-  contact_title:"Trabajemos Juntos", }
-};
-
-function switchLang(lang) {
-  document.documentElement.lang = lang === 'tr' ? 'tr' : lang === 'de' ? 'de' : lang === 'es' ? 'es' : 'en';
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    const key = el.getAttribute('data-i18n');
-    if (lang === 'en') {
-      if (el._originalText) el.textContent = el._originalText;
-    } else {
-      if (!el._originalText) el._originalText = el.textContent;
-      if (T[lang] && T[lang][key]) el.textContent = T[lang][key];
-    }
-  });
-  langBtn.textContent = langFlags[lang] + ' ' + langCodes[lang] + ' ▾';
-  document.querySelectorAll('.lang-option').forEach(o => o.classList.toggle('active', o.dataset.lang === lang));
-  langDropdown.classList.remove('open');
-}
-
-document.querySelectorAll('.lang-option').forEach(opt => {
-  opt.addEventListener('click', (e) => { e.stopPropagation(); switchLang(opt.dataset.lang); });
-});
 </script>
 </body>
 </html>
