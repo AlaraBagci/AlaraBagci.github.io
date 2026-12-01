@@ -38,7 +38,7 @@
     }
   ],
   "award": [
-    "Prize for Best Performance in MSc Applied AI, University of Warwick (2026)",
+    "Prize for Best Performance in MSc Applied Artificial Intelligence, University of Warwick (2026)",
     "WMG Excellence Scholarship, University of Warwick (2025)",
     "Runner-Up, Technology Captain of the Year, BT Haber Technology Captains Awards (2024)"
   ],
@@ -240,6 +240,17 @@ section { padding: 5rem 2rem; }
 .chart-fig figcaption { font-size: 0.78rem; color: var(--steel); line-height: 1.55; margin-top: 0.5rem; }
 .chart-title { font-size: 0.85rem; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
 @media (max-width: 900px) { .diss-grid { grid-template-columns: 1fr; } }
+
+.rp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.rp-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.14); border-radius: 16px; padding: 2rem; }
+.rp-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-light); border: 1px solid rgba(212,160,23,0.45); border-radius: 100px; padding: 0.25rem 0.8rem; margin-bottom: 1rem; }
+.rp-card h3 { font-family: var(--font-display); font-size: 1.4rem; color: var(--beige); margin-bottom: 1rem; line-height: 1.3; }
+.rp-card ul { list-style: none; margin-bottom: 1.25rem; }
+.rp-card li { position: relative; padding: 0.35rem 0 0.35rem 1.2rem; font-size: 0.92rem; line-height: 1.6; color: var(--cloud); }
+.rp-card li::before { content: '\2022'; position: absolute; left: 0; color: var(--gold-light); font-weight: 700; }
+.rp-link { color: var(--gold-light); font-weight: 700; font-size: 0.9rem; text-decoration: none; border-bottom: 1px solid rgba(212,160,23,0.5); }
+.rp-link:hover { color: var(--white); }
+@media (max-width: 900px) { .rp-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -268,7 +279,7 @@ section { padding: 5rem 2rem; }
       <div class="hero-stats">
         <div><div class="hero-stat-num">3+</div><div class="hero-stat-label">Years in production AI</div></div>
         <div><div class="hero-stat-num">1,200+</div><div class="hero-stat-label">K-Bot users</div></div>
-        <div><div class="hero-stat-num">4</div><div class="hero-stat-label">National Awards</div></div>
+        <div><div class="hero-stat-num">11</div><div class="hero-stat-label">RAG set-ups tested</div></div>
         <div><div class="hero-stat-num">#1</div><div class="hero-stat-label">Top of MSc cohort</div></div>
       </div>
       <div class="hero-actions">
@@ -286,9 +297,11 @@ section { padding: 5rem 2rem; }
         </div>
       </div>
       <div class="hero-card-items">
-        <div class="hero-card-item"><div class="hero-card-icon">📍</div><span>London, United Kingdom</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">💼</div><span>Software Engineer (AI), Monq · 2026</span></div>
         <div class="hero-card-item"><div class="hero-card-icon">🎓</div><span>MSc Applied AI (Distinction), University of Warwick</span></div>
         <div class="hero-card-item"><div class="hero-card-icon">⭐</div><span>Prize for Best Performance, MSc Applied AI</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">📍</div><span>London, United Kingdom</span></div>
+        <div class="hero-card-item"><div class="hero-card-icon">🛂</div><span>Graduate Visa holder · Seeking Skilled Worker sponsorship</span></div>
         <div class="hero-card-item"><div class="hero-card-icon">🏆</div><span>WMG Excellence Scholarship (Top 5%)</span></div>
         <div class="hero-card-item"><div class="hero-card-icon">🏅</div><span>Technology Captain Runner-Up 2024</span></div>
       </div>
@@ -315,6 +328,39 @@ section { padding: 5rem 2rem; }
   </div>
 </section>
 
+<section id="research-production" style="background:var(--navy);color:var(--beige)">
+  <div class="section-inner fade-up">
+    <div class="section-label" style="color:var(--gold-light)">Research and Production</div>
+    <h2 class="section-title" style="color:var(--beige)">I do the research, and I ship it</h2>
+    <p class="section-desc" style="color:var(--cloud)">The same habit sits behind both: measure first, then build, then keep checking.</p>
+    <div class="rp-grid">
+      <div class="rp-card">
+        <div class="rp-tag">Research</div>
+        <h3>Measure first, then recommend</h3>
+        <ul>
+          <li>MSc dissertation (Distinction) with Raiven: 11 RAG set-ups benchmarked on UK planning policy documents.</li>
+          <li>Hybrid retrieval lifted context precision from 0.634 to 0.929, and I traced where a reranker discarded graph evidence.</li>
+          <li>Prize for Best Performance in MSc Applied Artificial Intelligence.</li>
+          <li>Guest lecture on RAG and Graph-RAG for MSc students at Warwick.</li>
+          <li>Distinction in Ethical AI Implementation, with an audit of AI tools on the NHS Federated Data Platform.</li>
+        </ul>
+        <a href="#msc-projects" class="rp-link">See the research</a>
+      </div>
+      <div class="rp-card">
+        <div class="rp-tag">Production</div>
+        <h3>Ship it, test it, keep it running</h3>
+        <ul>
+          <li>K-Bot: a GPT-4 RAG assistant used by 1,200+ employees, with 3 national technology awards.</li>
+          <li>Monq, King's Cross: straight after my dissertation I joined an early-stage fintech and built its first AI service, CI evaluation checks and metrics.</li>
+          <li>Forecasting and quality-prediction models on Azure that added £250K+ a year and cut rework by 23%.</li>
+          <li>Daily code review, and AI-assisted development with Claude Code and Cursor.</li>
+        </ul>
+        <a href="#experience" class="rp-link">See the experience</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="experience" class="bg-alt">
   <div class="section-inner fade-up">
     <div class="section-label">Professional Experience</div>
@@ -326,7 +372,7 @@ section { padding: 5rem 2rem; }
           <span class="timeline-role">Software Engineer (AI) · Contract</span>
           <span class="timeline-date">September 2026 · December 2026</span>
         </div>
-        <div class="timeline-company">Monq (Fintech Startup), London, UK</div>
+        <div class="timeline-company">Monq (Fintech Startup), King's Cross, London, UK</div>
         <div class="project-cards">
           <div class="project-card">
             <h4>💼 Building the AI Foundations for a Fintech Startup</h4>
@@ -413,7 +459,8 @@ section { padding: 5rem 2rem; }
               <li>Graph retrieval found cross-document evidence, then a pointwise reranker discarded it: 14 of 30 questions held both required chunks before reranking, 1 of 30 after. Widening top-k from 5 to 8 tripled retention from 7% to 23%.</li>
               <li>Limits: single runs, one corpus, and an LLM-generated benchmark.</li>
             </ul>
-            <div class="msc-links" style="margin-top:1rem;"><a href="https://github.com/AlaraBagci/nppf-rag-dissertation" class="msc-link" target="_blank" rel="noopener">📂 GitHub Repo</a></div>
+            <div class="findings-title">Check the collaboration yourself</div>
+            <div class="msc-links" style="margin-top:0.5rem;"><a href="https://www.raiven.xyz/" class="msc-link" target="_blank" rel="noopener">🌐 Raiven, the industry partner</a><a href="https://lnkd.in/p/eSdYUEDd" class="msc-link" target="_blank" rel="noopener">🔗 Raiven's post about this work (1)</a><a href="https://lnkd.in/p/e7dxKQ7P" class="msc-link" target="_blank" rel="noopener">🔗 Raiven's post about this work (2)</a><a href="https://github.com/AlaraBagci/nppf-rag-dissertation" class="msc-link" target="_blank" rel="noopener">📂 GitHub Repo</a></div>
           </div>
           <figure class="chart-fig">
             <div class="chart-title">Average score by configuration, single-hop benchmark</div>
@@ -525,6 +572,13 @@ section { padding: 5rem 2rem; }
         </div>
       </div>
       <div class="msc-card">
+        <div class="badge badge-distinction">🎯 Distinction Grade</div>
+        <h3>Ethical Artificial Intelligence Implementation</h3>
+        <div class="module">WM9QD-15 · Ethical AI audit report</div>
+        <p>Wrote an independent ethical audit of the AI tools on the NHS Federated Data Platform, covering waiting-list prioritisation, discharge decisions and theatre scheduling. The audit applies utilitarian, deontological and virtue-ethics analysis, a bias and fairness analysis using equalised opportunity, and an explainability and privacy assessment. It specifies an audit workflow with AI Fairness 360, SHAP and LIME, reviews the system against the EU AI Act, ISO/IEC 42001, the NIST AI RMF and the OECD AI Principles, and ends with seven conditions for deployment.</p>
+        <div class="msc-links"><a href="https://drive.google.com/file/d/1eTtpuf5ndCPRPAuvGT4vvNEyoo-kNejU/view?usp=drive_link" class="msc-link" target="_blank" rel="noopener">📄 Read the audit report</a></div>
+      </div>
+      <div class="msc-card">
         <div class="badge badge-lecture">🎓 Guest Lecture</div>
         <h3>Introduction to RAG &amp; Emerging RAG Technologies</h3>
         <div class="module">WMG MSc Applied AI Module</div>
@@ -540,7 +594,7 @@ section { padding: 5rem 2rem; }
     <div class="section-label">Awards &amp; Recognition</div>
     <h2 class="section-title">Achievements &amp; Scholarships</h2>
     <div class="awards-grid">
-      <div class="award-card"><div class="award-icon">⭐</div><div><h4>Prize for Best Performance in MSc Applied AI</h4><div class="award-org">University of Warwick, WMG · Highest overall mark in the cohort</div><div class="award-year">2026</div></div></div>
+      <div class="award-card"><div class="award-icon">⭐</div><div><h4>Prize for Best Performance in MSc Applied Artificial Intelligence</h4><div class="award-org">University of Warwick, WMG · Highest overall mark in the cohort</div><div class="award-year">2026</div><a href="prize-confirmation.png" class="award-cert-link" target="_blank" rel="noopener">📜 View confirmation (WMG notification)</a></div></div>
       <div class="award-card"><div class="award-icon">🏆</div><div><h4>Runner-Up Technology Captain of the Year</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024 · National Recognition</div></div></div>
       <div class="award-card"><div class="award-icon">🥇</div><div><h4>1st Place: Digital Transformation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
       <div class="award-card"><div class="award-icon">🥈</div><div><h4>2nd Place: Cost Optimisation</h4><div class="award-org">BT Haber Technology Captains Awards</div><div class="award-year">2024</div></div></div>
@@ -568,7 +622,7 @@ section { padding: 5rem 2rem; }
             <li>Prize for Best Performance in MSc Applied AI, awarded for the highest overall mark in the cohort</li>
 <li>WMG Excellence Scholarship 2025: merit-based award for academic and professional excellence</li>
             <li>Dissertation: Evaluation of Retrieval Strategies for RAG-Based Systems in UK Planning Policy Documents (with Raiven)</li>
-            <li>Modules: Fundamentals of AI and Data Mining, Programming for AI, AI and Deep Learning, AI Research, Development and Management</li>
+            <li>Modules: Fundamentals of AI and Data Mining, Programming for AI, AI and Deep Learning, AI Research, Development and Management, Ethical Artificial Intelligence Implementation</li>
             <li>Guest Lecturer: Introduction to RAG and Emerging RAG Technologies</li>
           </ul>
         </div>
@@ -618,6 +672,7 @@ section { padding: 5rem 2rem; }
       <div class="extra-card">
         <h4>🔐 Forge: Google Cloud x NatWest Secure Intelligence Frontier Hackathon</h4>
         <p>Co-built Forge with a team from WMG MSc Applied AI: a coding assistant that turns one idea prompt into tested, production-ready code with security and ethics built in. Eleven YAML-configured agents and nine tools run a six-phase pipeline (planning, architecture, a security and dependency check before any code, test-driven building, a four-agent audit after the code, and a final review). Scanning covers OWASP and CWE, leaked personal data and secrets, and ethics under UK GDPR and the EU AI Act. A recovery agent restarts a crashed run from its execution trace. It runs on Vertex AI with Gemini 2.5 Pro and Google's A2A protocol, and ships as a VS Code extension with a live dashboard. The judges praised the technology stack, and the team made a demo video.</p>
+        <div class="extra-links"><a href="https://drive.google.com/file/d/1EltbVePIcSXw7Cl8YknEo7tRsn6bABWX/view?usp=drive_link" class="msc-link" target="_blank" rel="noopener">📄 View the pitch (PDF)</a></div>
         <div class="extra-meta">Google Cloud · NatWest · WMG Venture Studio · 2026</div>
       </div>
       <div class="extra-card">
